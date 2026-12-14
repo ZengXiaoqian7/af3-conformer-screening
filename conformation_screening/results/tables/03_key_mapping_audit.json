@@ -1,0 +1,322 @@
+{
+  "unpack_audit": {
+    "total_groups_4modes": 109570,
+    "total_candidates_4modes": 547850,
+    "anomalies": [],
+    "modes": {
+      "vanilla": {
+        "n_proteins": 107,
+        "n_groups": 21400,
+        "n_candidates": 107000,
+        "groups_per_protein_min": 200,
+        "groups_per_protein_max": 200,
+        "candidates_per_protein_min": 1000,
+        "candidates_per_protein_max": 1000,
+        "total_weight_sum": 107.0,
+        "max_pairwise_tm_asymmetry": 0.3406,
+        "offdiag_directed_pw_tm_gt_1_count": 84722,
+        "offdiag_sym_pw_tm_gt_1_count": 84722,
+        "molprobity_nan_count": 0,
+        "plddt_range": [
+          52.94497084048027,
+          96.42816473189608
+        ],
+        "ptm_range": [
+          0.28,
+          0.98
+        ],
+        "pae_range": [
+          1.970758814822005,
+          23.76130416734094
+        ],
+        "molprobity_range": [
+          0.5,
+          2.71
+        ],
+        "extra_ref_alignment": {
+          "P98194_vanilla": {
+            "n_refs": 9,
+            "refs": [
+              "7yah",
+              "7yai",
+              "7yaj",
+              "8iwp",
+              "8iwr",
+              "8iws",
+              "8iwt",
+              "8iwu",
+              "8iww"
+            ],
+            "n_candidates_aligned": 1000,
+            "subdir_prefix_tags": {
+              "tm_scores_vanilla": 1000
+            },
+            "sample_raw_key": [
+              "seed-84_sample-2/model.cif",
+              "tm_scores_vanilla"
+            ],
+            "sample_canonical_key": "P98194|vanilla||seed-84|sample-2"
+          },
+          "Q9NR30_vanilla": {
+            "n_refs": 3,
+            "refs": [
+              "6l5m",
+              "6l5n",
+              "6o5f"
+            ],
+            "n_candidates_aligned": 1000,
+            "subdir_prefix_tags": {
+              "tm_scores_vanilla": 1000
+            },
+            "sample_raw_key": [
+              "seed-84_sample-2/model.cif",
+              "tm_scores_vanilla"
+            ],
+            "sample_canonical_key": "Q9NR30|vanilla||seed-84|sample-2"
+          }
+        }
+      },
+      "afsample2": {
+        "n_proteins": 107,
+        "n_groups": 21400,
+        "n_candidates": 107000,
+        "groups_per_protein_min": 200,
+        "groups_per_protein_max": 200,
+        "candidates_per_protein_min": 1000,
+        "candidates_per_protein_max": 1000,
+        "total_weight_sum": 107.0,
+        "max_pairwise_tm_asymmetry": 0.4724,
+        "offdiag_directed_pw_tm_gt_1_count": 63842,
+        "offdiag_sym_pw_tm_gt_1_count": 63842,
+        "molprobity_nan_count": 0,
+        "plddt_range": [
+          39.04113778705637,
+          97.50197957344548
+        ],
+        "ptm_range": [
+          0.24,
+          0.98
+        ],
+        "pae_range": [
+          1.6283355838477367,
+          26.291696275918355
+        ],
+        "molprobity_range": [
+          0.5,
+          3.47
+        ],
+        "extra_ref_alignment": {
+          "P98194_afsample2": {
+            "n_refs": 9,
+            "refs": [
+              "7yah",
+              "7yai",
+              "7yaj",
+              "8iwp",
+              "8iwr",
+              "8iws",
+              "8iwt",
+              "8iwu",
+              "8iww"
+            ],
+            "n_candidates_aligned": 1000,
+            "subdir_prefix_tags": {
+              "afsample2": 1000
+            },
+            "sample_raw_key": [
+              "seed-20_sample-0/model.cif",
+              "tm_scores_afsample2_fraction_0.2"
+            ],
+            "sample_canonical_key": "P98194|afsample2|fraction_0.2|seed-20|sample-0"
+          },
+          "Q9NR30_afsample2": {
+            "n_refs": 3,
+            "refs": [
+              "6l5m",
+              "6l5n",
+              "6o5f"
+            ],
+            "n_candidates_aligned": 1000,
+            "subdir_prefix_tags": {
+              "x_masking": 1000
+            },
+            "sample_raw_key": [
+              "seed-20_sample-0/model.cif",
+              "tm_scores_x_masking_fraction_0.9"
+            ],
+            "sample_canonical_key": "Q9NR30|afsample2|fraction_0.9|seed-20|sample-0",
+            "x_masking_provenance_verified": true
+          }
+        }
+      },
+      "msa_subsampling": {
+        "n_proteins": 107,
+        "n_groups": 21400,
+        "n_candidates": 107000,
+        "groups_per_protein_min": 200,
+        "groups_per_protein_max": 200,
+        "candidates_per_protein_min": 1000,
+        "candidates_per_protein_max": 1000,
+        "total_weight_sum": 107.0,
+        "max_pairwise_tm_asymmetry": 0.3751,
+        "offdiag_directed_pw_tm_gt_1_count": 72808,
+        "offdiag_sym_pw_tm_gt_1_count": 72808,
+        "molprobity_nan_count": 0,
+        "plddt_range": [
+          37.55561586638831,
+          97.30527485731452
+        ],
+        "ptm_range": [
+          0.24,
+          0.98
+        ],
+        "pae_range": [
+          1.7085155178326474,
+          25.9899893758487
+        ],
+        "molprobity_range": [
+          0.5,
+          2.83
+        ],
+        "extra_ref_alignment": {
+          "P98194_msa_subsampling": {
+            "n_refs": 9,
+            "refs": [
+              "7yah",
+              "7yai",
+              "7yaj",
+              "8iwp",
+              "8iwr",
+              "8iws",
+              "8iwt",
+              "8iwu",
+              "8iww"
+            ],
+            "n_candidates_aligned": 1000,
+            "subdir_prefix_tags": {
+              "tm_scores_msa_subsampling": 1000
+            },
+            "sample_raw_key": [
+              "seed-20_sample-0/model.cif",
+              "tm_scores_msa_subsampling_depth_256"
+            ],
+            "sample_canonical_key": "P98194|msa_subsampling|depth_256|seed-20|sample-0"
+          },
+          "Q9NR30_msa_subsampling": {
+            "n_refs": 3,
+            "refs": [
+              "6l5m",
+              "6l5n",
+              "6o5f"
+            ],
+            "n_candidates_aligned": 1000,
+            "subdir_prefix_tags": {
+              "tm_scores_msa_subsampling": 1000
+            },
+            "sample_raw_key": [
+              "seed-20_sample-0/model.cif",
+              "tm_scores_msa_subsampling_depth_256"
+            ],
+            "sample_canonical_key": "Q9NR30|msa_subsampling|depth_256|seed-20|sample-0"
+          }
+        }
+      },
+      "clustering": {
+        "n_proteins": 107,
+        "n_groups": 45370,
+        "n_candidates": 226850,
+        "groups_per_protein_min": 200,
+        "groups_per_protein_max": 915,
+        "candidates_per_protein_min": 1000,
+        "candidates_per_protein_max": 4575,
+        "total_weight_sum": 107.0,
+        "max_pairwise_tm_asymmetry": 0.4427,
+        "offdiag_directed_pw_tm_gt_1_count": 170058,
+        "offdiag_sym_pw_tm_gt_1_count": 170058,
+        "molprobity_nan_count": 0,
+        "plddt_range": [
+          39.50138830897704,
+          97.2770832081706
+        ],
+        "ptm_range": [
+          0.24,
+          0.97
+        ],
+        "pae_range": [
+          1.7420026363168724,
+          25.495425986251927
+        ],
+        "molprobity_range": [
+          0.5,
+          2.85
+        ],
+        "extra_ref_alignment": {
+          "P98194_clustering": {
+            "n_refs": 9,
+            "refs": [
+              "7yah",
+              "7yai",
+              "7yaj",
+              "8iwp",
+              "8iwr",
+              "8iws",
+              "8iwt",
+              "8iwu",
+              "8iww"
+            ],
+            "n_candidates_aligned": 3615,
+            "subdir_prefix_tags": {
+              "tm_scores_clustering_tgz": 3615
+            },
+            "sample_raw_key": [
+              "seed-1_sample-3/model.cif",
+              "tm_scores_clustering_p98194_079.tgz"
+            ],
+            "sample_canonical_key": "P98194|clustering|p98194_079|seed-1|sample-3"
+          },
+          "Q9NR30_clustering": {
+            "n_refs": 3,
+            "refs": [
+              "6l5m",
+              "6l5n",
+              "6o5f"
+            ],
+            "n_candidates_aligned": 1080,
+            "subdir_prefix_tags": {
+              "tm_scores_clustering_tgz": 1080
+            },
+            "sample_raw_key": [
+              "seed-4_sample-4/model.cif",
+              "tm_scores_clustering_q9nr30_026.tgz"
+            ],
+            "sample_canonical_key": "Q9NR30|clustering|q9nr30_026|seed-4|sample-4"
+          }
+        }
+      }
+    }
+  },
+  "structure_zip_audit": {
+    "zip_path": "/Users/zzzz/Downloads/selected_structure_predictions (1).zip",
+    "total_files": 864,
+    "cif_files": 744,
+    "pdb_files": 120,
+    "other_files": 0,
+    "unique_files_by_sha256": 808,
+    "duplicate_extra_copies": 56,
+    "n_proteins_covered": 3,
+    "per_protein": {
+      "P71447": {
+        "raw_files": 172,
+        "unique_sha256": 172
+      },
+      "P98194": {
+        "raw_files": 172,
+        "unique_sha256": 172
+      },
+      "Q9NR30": {
+        "raw_files": 520,
+        "unique_sha256": 464
+      }
+    }
+  }
+}

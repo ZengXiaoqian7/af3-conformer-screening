@@ -1,0 +1,14 @@
+# Binary caches, checkpoints, and raw datasets
+*.pkl
+*.npz
+*.zip
+*.pt
+*.pth
+conformation_screening/results/cache/
+conformation_screening/results/budget_screening/oof/
+
+# Python and OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

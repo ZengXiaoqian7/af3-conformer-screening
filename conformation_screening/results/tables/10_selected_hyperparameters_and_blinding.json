@@ -1,0 +1,1090 @@
+{
+  "blinding_checks": {
+    "vanilla": "PASS (alignment-free path takes zero TM input; bit-identical verified)",
+    "afsample2": "PASS (alignment-free path takes zero TM input; bit-identical verified)",
+    "msa_subsampling": "PASS (alignment-free path takes zero TM input; bit-identical verified)",
+    "clustering": "PASS (alignment-free path takes zero TM input; bit-identical verified)"
+  },
+  "hyperparameters": {
+    "vanilla": {
+      "LR_conf_Y_r5": [
+        {
+          "fold": 0,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.257683
+        },
+        {
+          "fold": 1,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.151889
+        },
+        {
+          "fold": 2,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.260946
+        },
+        {
+          "fold": 3,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.24466
+        },
+        {
+          "fold": 4,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.248331
+        }
+      ],
+      "LR_conf_geom_Y_r5": [
+        {
+          "fold": 0,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.204952
+        },
+        {
+          "fold": 1,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.130133
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.160228
+        },
+        {
+          "fold": 3,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.198021
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.209974
+        }
+      ],
+      "LR_conf_Y_far": [
+        {
+          "fold": 0,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.292475
+        },
+        {
+          "fold": 1,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.161115
+        },
+        {
+          "fold": 2,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.288567
+        },
+        {
+          "fold": 3,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.27261
+        },
+        {
+          "fold": 4,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.273247
+        }
+      ],
+      "LR_conf_geom_Y_far": [
+        {
+          "fold": 0,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.255441
+        },
+        {
+          "fold": 1,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.146145
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.20766
+        },
+        {
+          "fold": 3,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.245441
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.259156
+        }
+      ],
+      "LR_r1_conf_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.399729
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.344826
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.379107
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.372697
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.312243
+        }
+      ],
+      "LR_DQ_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.264529
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.223023
+        },
+        {
+          "fold": 2,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.211271
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.253856
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.208244
+        }
+      ],
+      "LR_pair_far": [
+        {
+          "fold": 0,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.188201
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.126463
+        },
+        {
+          "fold": 2,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.150566
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.199958
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.204732
+        }
+      ],
+      "LR_all5_far": [
+        {
+          "fold": 0,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.19062
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.136447
+        },
+        {
+          "fold": 2,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.158014
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.193874
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.197368
+        }
+      ],
+      "HGBDT_all5_far": [
+        {
+          "fold": 0,
+          "max_depth": 2,
+          "max_leaf_nodes": 4,
+          "max_iter": 90,
+          "min_samples_leaf": 200,
+          "l2_regularization": 10.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.231574
+        },
+        {
+          "fold": 1,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 60,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.137821
+        },
+        {
+          "fold": 2,
+          "max_depth": 2,
+          "max_leaf_nodes": 4,
+          "max_iter": 90,
+          "min_samples_leaf": 200,
+          "l2_regularization": 10.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.213541
+        },
+        {
+          "fold": 3,
+          "max_depth": 2,
+          "max_leaf_nodes": 4,
+          "max_iter": 90,
+          "min_samples_leaf": 200,
+          "l2_regularization": 10.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.211335
+        },
+        {
+          "fold": 4,
+          "max_depth": 2,
+          "max_leaf_nodes": 4,
+          "max_iter": 90,
+          "min_samples_leaf": 200,
+          "l2_regularization": 10.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.217305
+        }
+      ]
+    },
+    "afsample2": {
+      "LR_conf_Y_r5": [
+        {
+          "fold": 0,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.272264
+        },
+        {
+          "fold": 1,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.244642
+        },
+        {
+          "fold": 2,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.289048
+        },
+        {
+          "fold": 3,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.267093
+        },
+        {
+          "fold": 4,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.280863
+        }
+      ],
+      "LR_conf_geom_Y_r5": [
+        {
+          "fold": 0,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.233766
+        },
+        {
+          "fold": 1,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.209924
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.251189
+        },
+        {
+          "fold": 3,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.210489
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.226677
+        }
+      ],
+      "LR_conf_Y_far": [
+        {
+          "fold": 0,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.303725
+        },
+        {
+          "fold": 1,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.26432
+        },
+        {
+          "fold": 2,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.313685
+        },
+        {
+          "fold": 3,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.296301
+        },
+        {
+          "fold": 4,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.303442
+        }
+      ],
+      "LR_conf_geom_Y_far": [
+        {
+          "fold": 0,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.273893
+        },
+        {
+          "fold": 1,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.241582
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.28624
+        },
+        {
+          "fold": 3,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.2547
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.258039
+        }
+      ],
+      "LR_r1_conf_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.416977
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.398572
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.40794
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.409503
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.360582
+        }
+      ],
+      "LR_DQ_far": [
+        {
+          "fold": 0,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.312344
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.272869
+        },
+        {
+          "fold": 2,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.29727
+        },
+        {
+          "fold": 3,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.290457
+        },
+        {
+          "fold": 4,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.261077
+        }
+      ],
+      "LR_pair_far": [
+        {
+          "fold": 0,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.249627
+        },
+        {
+          "fold": 1,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.21448
+        },
+        {
+          "fold": 2,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.252315
+        },
+        {
+          "fold": 3,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.231245
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.247205
+        }
+      ],
+      "LR_all5_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.246306
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.220311
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.24886
+        },
+        {
+          "fold": 3,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.228417
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.238577
+        }
+      ],
+      "HGBDT_all5_far": [
+        {
+          "fold": 0,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 100,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.23638
+        },
+        {
+          "fold": 1,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 60,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.191726
+        },
+        {
+          "fold": 2,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 60,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.239806
+        },
+        {
+          "fold": 3,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 100,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.19689
+        },
+        {
+          "fold": 4,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 100,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.21647
+        }
+      ]
+    },
+    "msa_subsampling": {
+      "LR_conf_Y_r5": [
+        {
+          "fold": 0,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.304647
+        },
+        {
+          "fold": 1,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.268065
+        },
+        {
+          "fold": 2,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.326542
+        },
+        {
+          "fold": 3,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.299292
+        },
+        {
+          "fold": 4,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.304371
+        }
+      ],
+      "LR_conf_geom_Y_r5": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.261232
+        },
+        {
+          "fold": 1,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.228476
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.264424
+        },
+        {
+          "fold": 3,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.23078
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.240309
+        }
+      ],
+      "LR_conf_Y_far": [
+        {
+          "fold": 0,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.32664
+        },
+        {
+          "fold": 1,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.281556
+        },
+        {
+          "fold": 2,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.347031
+        },
+        {
+          "fold": 3,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.325027
+        },
+        {
+          "fold": 4,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.319918
+        }
+      ],
+      "LR_conf_geom_Y_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.285923
+        },
+        {
+          "fold": 1,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.250796
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.290349
+        },
+        {
+          "fold": 3,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.269608
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.254345
+        }
+      ],
+      "LR_r1_conf_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.420461
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.391242
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.414777
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.413336
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.377783
+        }
+      ],
+      "LR_DQ_far": [
+        {
+          "fold": 0,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.296633
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.262487
+        },
+        {
+          "fold": 2,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.27675
+        },
+        {
+          "fold": 3,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.272631
+        },
+        {
+          "fold": 4,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.249377
+        }
+      ],
+      "LR_pair_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.258418
+        },
+        {
+          "fold": 1,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.232191
+        },
+        {
+          "fold": 2,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.257482
+        },
+        {
+          "fold": 3,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.240703
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.248435
+        }
+      ],
+      "LR_all5_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.253821
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.235517
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.263299
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.237605
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.234995
+        }
+      ],
+      "HGBDT_all5_far": [
+        {
+          "fold": 0,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 100,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.231136
+        },
+        {
+          "fold": 1,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 100,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.201905
+        },
+        {
+          "fold": 2,
+          "max_depth": 2,
+          "max_leaf_nodes": 4,
+          "max_iter": 90,
+          "min_samples_leaf": 200,
+          "l2_regularization": 10.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.245104
+        },
+        {
+          "fold": 3,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 100,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.182472
+        },
+        {
+          "fold": 4,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 100,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.225791
+        }
+      ]
+    },
+    "clustering": {
+      "LR_conf_Y_r5": [
+        {
+          "fold": 0,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.323696
+        },
+        {
+          "fold": 1,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.288242
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.334278
+        },
+        {
+          "fold": 3,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.320521
+        },
+        {
+          "fold": 4,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.329327
+        }
+      ],
+      "LR_conf_geom_Y_r5": [
+        {
+          "fold": 0,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.264176
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.23238
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.265014
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.269279
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.273773
+        }
+      ],
+      "LR_conf_Y_far": [
+        {
+          "fold": 0,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.349683
+        },
+        {
+          "fold": 1,
+          "C": 0.2,
+          "inner_weighted_log_loss": 0.306743
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.348137
+        },
+        {
+          "fold": 3,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.343171
+        },
+        {
+          "fold": 4,
+          "C": 1.0,
+          "inner_weighted_log_loss": 0.345459
+        }
+      ],
+      "LR_conf_geom_Y_far": [
+        {
+          "fold": 0,
+          "C": 5.0,
+          "inner_weighted_log_loss": 0.287784
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.262305
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.285591
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.293159
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.29212
+        }
+      ],
+      "LR_r1_conf_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.457419
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.388821
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.445806
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.447569
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.413201
+        }
+      ],
+      "LR_DQ_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.329151
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.300904
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.317639
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.29565
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.300489
+        }
+      ],
+      "LR_pair_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.27846
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.264671
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.296403
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.260445
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.28986
+        }
+      ],
+      "LR_all5_far": [
+        {
+          "fold": 0,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.279756
+        },
+        {
+          "fold": 1,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.267828
+        },
+        {
+          "fold": 2,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.291048
+        },
+        {
+          "fold": 3,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.260332
+        },
+        {
+          "fold": 4,
+          "C": 0.05,
+          "inner_weighted_log_loss": 0.288669
+        }
+      ],
+      "HGBDT_all5_far": [
+        {
+          "fold": 0,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 100,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.274572
+        },
+        {
+          "fold": 1,
+          "max_depth": 2,
+          "max_leaf_nodes": 4,
+          "max_iter": 90,
+          "min_samples_leaf": 200,
+          "l2_regularization": 10.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.252022
+        },
+        {
+          "fold": 2,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "max_iter": 100,
+          "min_samples_leaf": 200,
+          "l2_regularization": 5.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.258609
+        },
+        {
+          "fold": 3,
+          "max_depth": 2,
+          "max_leaf_nodes": 4,
+          "max_iter": 90,
+          "min_samples_leaf": 200,
+          "l2_regularization": 10.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.285576
+        },
+        {
+          "fold": 4,
+          "max_depth": 2,
+          "max_leaf_nodes": 4,
+          "max_iter": 90,
+          "min_samples_leaf": 200,
+          "l2_regularization": 10.0,
+          "early_stopping": false,
+          "inner_weighted_log_loss": 0.28959
+        }
+      ]
+    }
+  }
+}

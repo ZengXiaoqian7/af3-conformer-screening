@@ -1,0 +1,25 @@
+mode,target_label,contrast,point_delta_hits_k20,boot_mean,boot_ci95_lo,boot_ci95_hi,prob_gt_zero
+vanilla,Y_r5,LR(X_conf+X_geom) - LR(X_conf),0.6187,0.6324,0.0079,1.264,0.9755
+vanilla,Y_far,LR(X_conf+X_geom) - LR(X_conf),0.1861,0.3353,-0.3151,0.981,0.8535
+vanilla,Y_far,rest3_increment: LR_all5 - LR_pair,0.4008,0.3354,-0.0101,0.769,0.967
+vanilla,Y_far,total_gain: LR_all5 - D_far_Q_far,1.6613,1.3499,-0.2041,2.959,0.9515
+vanilla,Y_far,tree_vs_lr: HGBDT_all5 - LR_all5,-0.6627,-0.615,-1.794,0.3054,0.1025
+vanilla,Y_far,deepsets_vs_lr: DeepSets_ens3 - LR_all5,0.7799,0.6403,-0.181,1.7712,0.909
+afsample2,Y_r5,LR(X_conf+X_geom) - LR(X_conf),1.2645,1.1421,0.173,1.9231,0.9895
+afsample2,Y_far,LR(X_conf+X_geom) - LR(X_conf),0.9643,0.8589,-0.0742,1.642,0.964
+afsample2,Y_far,rest3_increment: LR_all5 - LR_pair,0.2088,0.2054,-0.013,0.46,0.9655
+afsample2,Y_far,total_gain: LR_all5 - D_far_Q_far,3.3984,2.9721,1.3577,4.683,1.0
+afsample2,Y_far,tree_vs_lr: HGBDT_all5 - LR_all5,-0.0612,-0.0872,-0.593,0.3951,0.3655
+afsample2,Y_far,deepsets_vs_lr: DeepSets_ens3 - LR_all5,0.1549,0.1749,-0.352,0.697,0.7555
+msa_subsampling,Y_r5,LR(X_conf+X_geom) - LR(X_conf),1.799,1.5899,0.4269,2.669,0.9985
+msa_subsampling,Y_far,LR(X_conf+X_geom) - LR(X_conf),1.4548,1.298,0.105,2.3831,0.9865
+msa_subsampling,Y_far,rest3_increment: LR_all5 - LR_pair,0.2472,0.178,-0.072,0.45,0.9105
+msa_subsampling,Y_far,total_gain: LR_all5 - D_far_Q_far,3.1332,2.6654,1.2129,4.3531,1.0
+msa_subsampling,Y_far,tree_vs_lr: HGBDT_all5 - LR_all5,0.413,0.3931,-0.141,1.1151,0.911
+msa_subsampling,Y_far,deepsets_vs_lr: DeepSets_ens3 - LR_all5,-0.2131,-0.074,-0.757,0.7411,0.417
+clustering,Y_r5,LR(X_conf+X_geom) - LR(X_conf),1.5021,1.3941,0.0708,3.0845,0.9845
+clustering,Y_far,LR(X_conf+X_geom) - LR(X_conf),1.5479,1.4474,0.095,3.2072,0.984
+clustering,Y_far,rest3_increment: LR_all5 - LR_pair,-0.1845,-0.1423,-0.613,0.2031,0.2595
+clustering,Y_far,total_gain: LR_all5 - D_far_Q_far,3.2708,2.6086,1.1775,4.1781,1.0
+clustering,Y_far,tree_vs_lr: HGBDT_all5 - LR_all5,0.1118,0.0287,-0.663,0.629,0.549
+clustering,Y_far,deepsets_vs_lr: DeepSets_ens3 - LR_all5,0.5205,0.4297,-0.387,1.4754,0.841

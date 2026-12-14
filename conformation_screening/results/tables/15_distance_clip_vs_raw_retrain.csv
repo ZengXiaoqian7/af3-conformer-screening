@@ -1,0 +1,17 @@
+mode,method,hits_k20_D_clip,hits_k20_D_raw,delta_clip_minus_raw,full_hits_clip,full_hits_raw
+vanilla,D_far_Q_far,7.3734,7.3734,0.0,12.155,12.18
+vanilla,LR_pair,8.6339,8.617,0.0169,12.155,12.18
+vanilla,LR_all5,9.0347,8.9855,0.0492,12.155,12.18
+vanilla,HGBDT_all5,8.372,8.3984,-0.0264,12.155,12.18
+afsample2,D_far_Q_far,7.189,7.189,0.0,14.635,14.635
+afsample2,LR_pair,10.3786,10.3871,-0.0085,14.635,14.635
+afsample2,LR_all5,10.5874,10.5508,0.0366,14.635,14.635
+afsample2,HGBDT_all5,10.5262,10.492,0.0342,14.635,14.635
+msa_subsampling,D_far_Q_far,7.7656,7.7656,0.0,14.64,14.635
+msa_subsampling,LR_pair,10.6516,10.6786,-0.027,14.64,14.635
+msa_subsampling,LR_all5,10.8988,10.8648,0.034,14.64,14.635
+msa_subsampling,HGBDT_all5,11.3118,11.2305,0.0813,14.64,14.635
+clustering,D_far_Q_far,7.3171,7.3171,0.0,15.7695,15.7744
+clustering,LR_pair,10.7724,10.7715,0.0009,15.7695,15.7744
+clustering,LR_all5,10.5879,10.5691,0.0188,15.7695,15.7744
+clustering,HGBDT_all5,10.6997,10.6436,0.0561,15.7695,15.7744

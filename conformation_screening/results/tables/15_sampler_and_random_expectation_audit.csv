@@ -1,0 +1,5 @@
+mode,schedule_dtype,n_rounds,min_n_p,max_n_p,max_local_index_seen,has_index_gt_255,max_visit_count_diff,exact_random_k20_within_fold,sim_random_k20_within_fold,abs_err_k20,exact_random_k21_global,sim_random_k21_global,abs_err_k21
+vanilla,int32,10000,200,200,199,0,0,2.2887,2.2825,0.0062,2.3856,2.3827,0.0029
+afsample2,int32,10000,200,200,199,0,0,2.7469,2.7373,0.0096,2.8723,2.883,0.0107
+msa_subsampling,int32,10000,200,200,199,0,0,2.7466,2.7169,0.0297,2.8733,2.8891,0.0158
+clustering,int32,10000,200,915,914,1,1,2.9651,2.9411,0.024,3.0946,3.0777,0.0169

@@ -1,0 +1,17 @@
+mode,stratum,raw_total_loss,raw_both_same_state,raw_at_least_one_unclassified,raw_r1_unclassified_unreachable,raw_r1_classified_r2_unclassified,W_total_loss,W_share_of_all_loss,W_both_same_state,W_same_state_share_within_stratum,W_at_least_one_unclassified,W_unclassified_share_within_stratum,W_r1_unclassified_unreachable,W_r1_classified_r2_unclassified
+vanilla,ALL_G1_Y12_0,2031,1968,63,25,38,10.155,1.0,9.84,0.968981,0.315,0.031019,0.125,0.19
+vanilla,comp_4_1,1137,1137,0,0,0,5.685,0.559823,5.685,1.0,0.0,0.0,0.0,0.0
+vanilla,comp_3_2,797,797,0,0,0,3.985,0.392418,3.985,1.0,0.0,0.0,0.0,0.0
+vanilla,comp_with_unclassified,97,34,63,25,38,0.485,0.04776,0.17,0.350515,0.315,0.649485,0.125,0.19
+afsample2,ALL_G1_Y12_0,2455,2393,62,38,24,12.275,1.0,11.965,0.974745,0.31,0.025255,0.19,0.12
+afsample2,comp_4_1,1321,1321,0,0,0,6.605,0.538086,6.605,1.0,0.0,0.0,0.0,0.0
+afsample2,comp_3_2,1012,1012,0,0,0,5.06,0.41222,5.06,1.0,0.0,0.0,0.0,0.0
+afsample2,comp_with_unclassified,122,60,62,38,24,0.61,0.049695,0.3,0.491803,0.31,0.508197,0.19,0.12
+msa_subsampling,ALL_G1_Y12_0,2360,2310,50,19,31,11.8,1.0,11.55,0.978814,0.25,0.021186,0.095,0.155
+msa_subsampling,comp_4_1,1240,1240,0,0,0,6.2,0.525424,6.2,1.0,0.0,0.0,0.0,0.0
+msa_subsampling,comp_3_2,1036,1036,0,0,0,5.18,0.438983,5.18,1.0,0.0,0.0,0.0,0.0
+msa_subsampling,comp_with_unclassified,84,34,50,19,31,0.42,0.035593,0.17,0.404762,0.25,0.595238,0.095,0.155
+clustering,ALL_G1_Y12_0,6568,6476,92,18,74,14.256347,1.0,14.011374,0.982817,0.244973,0.017183,0.051016,0.193956
+clustering,comp_4_1,3181,3181,0,0,0,7.67926,0.538655,7.67926,1.0,0.0,0.0,0.0,0.0
+clustering,comp_3_2,3181,3181,0,0,0,6.008367,0.421452,6.008367,1.0,0.0,0.0,0.0,0.0
+clustering,comp_with_unclassified,206,114,92,18,74,0.56872,0.039892,0.323747,0.569256,0.244973,0.430744,0.051016,0.193956

@@ -1,0 +1,17 @@
+uniprot_id,protein_name,mode,fixed_t3_pdb,t3_threshold_mode,t3_threshold_val,n_groups,n_G1,n_G0,n_H_all,n_H_in_G0,frac_H_in_G0,cov_G_before,cov_G_ext_after,r1_r2_new_retained_in_G0,r1_r2_missed_H_in_G0,r1_r5_new_retained_in_G0,r1_r5_missed_H_in_G0,r1_far_new_retained_in_G0,r1_far_missed_H_in_G0
+Q9NR30,DDX21,vanilla,6L5N,primary_t3_gt_0p9,0.9,200,0,200,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+Q9NR30,DDX21,vanilla,6L5N,sensitivity_t3_gt_tau,0.8,200,0,200,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+Q9NR30,DDX21,afsample2,6L5N,primary_t3_gt_0p9,0.9,200,0,200,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+Q9NR30,DDX21,afsample2,6L5N,sensitivity_t3_gt_tau,0.8,200,0,200,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+Q9NR30,DDX21,msa_subsampling,6L5N,primary_t3_gt_0p9,0.9,200,0,200,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+Q9NR30,DDX21,msa_subsampling,6L5N,sensitivity_t3_gt_tau,0.8,200,0,200,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+Q9NR30,DDX21,clustering,6L5N,primary_t3_gt_0p9,0.9,216,0,216,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+Q9NR30,DDX21,clustering,6L5N,sensitivity_t3_gt_tau,0.8,216,0,216,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+P98194,SPCA1,vanilla,8IWP,primary_t3_gt_0p9,0.9,200,0,200,72,72,0.36,0.0,0.36,24,48,44,28,68,4
+P98194,SPCA1,vanilla,8IWP,sensitivity_t3_gt_tau,0.8,200,0,200,72,72,0.36,0.0,0.36,24,48,47,25,72,0
+P98194,SPCA1,afsample2,8IWP,primary_t3_gt_0p9,0.9,200,70,130,66,54,0.41538,0.35,0.62,5,49,27,27,39,15
+P98194,SPCA1,afsample2,8IWP,sensitivity_t3_gt_tau,0.8,200,70,130,107,77,0.59231,0.35,0.735,12,65,56,21,73,4
+P98194,SPCA1,msa_subsampling,8IWP,primary_t3_gt_0p9,0.9,200,1,199,58,58,0.29146,0.005,0.295,14,44,34,24,43,15
+P98194,SPCA1,msa_subsampling,8IWP,sensitivity_t3_gt_tau,0.8,200,1,199,63,62,0.31156,0.005,0.315,14,48,50,12,62,0
+P98194,SPCA1,clustering,8IWP,primary_t3_gt_0p9,0.9,723,52,671,463,453,0.67511,0.07192,0.69848,11,442,162,291,170,283
+P98194,SPCA1,clustering,8IWP,sensitivity_t3_gt_tau,0.8,723,52,671,668,641,0.95529,0.07192,0.95851,81,560,583,58,636,5

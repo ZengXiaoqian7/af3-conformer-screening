@@ -1,0 +1,5 @@
+mode,n_zero_G_proteins,n_pos_G_proteins,raw_G1_r1_unclassified_groups,W_G1_r1_unclassified,n_proteins_with_G1_r1_unclassified
+vanilla,65,42,25,0.125,4
+afsample2,44,63,38,0.19,10
+msa_subsampling,54,53,19,0.095,6
+clustering,53,54,18,0.051016,7

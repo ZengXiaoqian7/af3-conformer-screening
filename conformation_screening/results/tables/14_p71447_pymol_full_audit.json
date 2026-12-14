@@ -1,0 +1,88 @@
+{
+  "experimental_atom_audit": {
+    "n_heavy_2WFA_altA": 1708,
+    "n_heavy_2WF5_altA": 1680,
+    "n_common_heavy_atoms": 1680,
+    "atoms_only_in_2WFA_count": 28,
+    "atoms_only_in_2WFA_resis": [
+      219,
+      220,
+      221
+    ],
+    "atoms_only_in_2WF5_count": 0,
+    "atoms_only_in_2WF5_resis": [],
+    "nearby_altlocs_within_8A": {
+      "wfa": [
+        [
+          15,
+          "ASP",
+          "A"
+        ],
+        [
+          15,
+          "ASP",
+          "B"
+        ],
+        [
+          56,
+          "ILE",
+          "A"
+        ],
+        [
+          56,
+          "ILE",
+          "B"
+        ],
+        [
+          150,
+          "ILE",
+          "A"
+        ],
+        [
+          150,
+          "ILE",
+          "B"
+        ]
+      ],
+      "wfs": [
+        [
+          144,
+          "SER",
+          "A"
+        ],
+        [
+          144,
+          "SER",
+          "B"
+        ]
+      ]
+    }
+  },
+  "rmsd_exp_2WFA_vs_2WF5": {
+    "full_core_rmsd_A": 0.5464,
+    "full_core_n_ca": 145,
+    "iter_core_rmsd_A": 0.2572,
+    "iter_core_n_ca": 109
+  },
+  "rmsd_example_open_vs_closed": {
+    "full_core_rmsd_A": 0.1663,
+    "full_core_n_ca": 148,
+    "iter_core_rmsd_A": 0.0632,
+    "iter_core_n_ca": 105
+  },
+  "rmsd_example_open_vs_2WFA": {
+    "full_core_rmsd_A": 0.3165,
+    "full_core_n_ca": 148,
+    "iter_core_rmsd_A": 0.176,
+    "iter_core_n_ca": 124
+  },
+  "rmsd_example_closed_vs_2WF5": {
+    "full_core_rmsd_A": 0.3661,
+    "full_core_n_ca": 145,
+    "iter_core_rmsd_A": 0.2902,
+    "iter_core_n_ca": 132
+  },
+  "n_selected_open_reclassified": 10,
+  "n_selected_closed_reclassified": 10,
+  "open_closed_seed_intersection": 0
+}

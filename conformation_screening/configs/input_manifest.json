@@ -1,0 +1,62 @@
+[
+  {
+    "input_key": "protein_data_pkl",
+    "filename": "protein_data.pkl",
+    "path": "/Users/zzzz/Downloads/protein_data.pkl",
+    "expected_md5": "93f275f36da5e2b3ac0b39b9f9a8b0de",
+    "source": "Zenodo 20624715 (v2)",
+    "license": "CC BY-NC-SA 4.0",
+    "role": "Primary 107 dual-state protein scores across AF3 modes (vanilla, afsample2, msa_subsampling, clustering) + MolProbity + pairwise TM + extra refs",
+    "actual_md5": "93f275f36da5e2b3ac0b39b9f9a8b0de",
+    "sha256": "b93d18d85821d481cc67f4eef3584b7a1c6ad0cc02bec980341d068b1fa1c125",
+    "size_bytes": 710162686,
+    "size_mb_decimal": 710.163,
+    "size_mib_binary": 677.264,
+    "md5_verified": true
+  },
+  {
+    "input_key": "tm_score_analysis_py",
+    "filename": "TM_score_analysis.py",
+    "path": "/Users/zzzz/Downloads/TM_score_analysis.py",
+    "expected_md5": "ed4399918e54a7020f51fc803fe401e1",
+    "source": "Zenodo 20624715 (v2)",
+    "license": "CC BY-NC-SA 4.0",
+    "role": "Original ProteinData/StateStats class definitions and key-cleaning reference",
+    "actual_md5": "ed4399918e54a7020f51fc803fe401e1",
+    "sha256": "5aa55ce5c9c378538b5db06dec079197f523e10546016efe9769624584ef92aa",
+    "size_bytes": 88741,
+    "size_mb_decimal": 0.089,
+    "size_mib_binary": 0.085,
+    "md5_verified": true
+  },
+  {
+    "input_key": "selected_structure_predictions_zip",
+    "filename": "selected_structure_predictions (1).zip",
+    "path": "/Users/zzzz/Downloads/selected_structure_predictions (1).zip",
+    "expected_md5": "ba21b7791415d990bad23f00b2df0e0e",
+    "source": "Zenodo 20624715 (v2)",
+    "license": "CC BY-NC-SA 4.0",
+    "role": "Selected top-1% predicted CIF/PDB coordinates for 3 proteins (P71447, P98194, Q9NR30)",
+    "actual_md5": "ba21b7791415d990bad23f00b2df0e0e",
+    "sha256": "dbe3f54450ccae9fe36f148567d497d4f9a5728e2480f2e30c1aac5be2ecaeaf",
+    "size_bytes": 98070815,
+    "size_mb_decimal": 98.071,
+    "size_mib_binary": 93.528,
+    "md5_verified": true
+  },
+  {
+    "input_key": "model_quality_data_zip",
+    "filename": "model_quality_data.zip",
+    "path": "/Users/zzzz/Downloads/model_quality_data.zip",
+    "expected_md5": "e2ada1f3927ff5c7c2551efe64baa729",
+    "source": "Zenodo 22669617 (AFsample3)",
+    "license": "Zenodo public benchmark record (Kalakoti et al., Commun. Biol. 2026)",
+    "role": "External per-model confidence & TM-to-reference scores for ID-deduplicated ranking corroboration (334 target records)",
+    "actual_md5": "e2ada1f3927ff5c7c2551efe64baa729",
+    "sha256": "6b5496d52b73de8ebdf8cdd90361195f8000fc3bf570a57df47c824707f6dbc8",
+    "size_bytes": 78791014,
+    "size_mb_decimal": 78.791,
+    "size_mib_binary": 75.141,
+    "md5_verified": true
+  }
+]

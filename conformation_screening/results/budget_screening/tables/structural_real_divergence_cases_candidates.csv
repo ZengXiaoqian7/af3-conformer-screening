@@ -1,0 +1,11 @@
+case_type,uniprot_id,mode,condition,seed,plddt_rank,sample_id,canonical_candidate_id,is_r1,is_r5,is_far,pLDDT,pTM,PAE,MolProbity,D_from_r1_clip,TM_state1,TM_state2,tau,matched_state,group_G,group_Y_r5,group_Y_far
+far_only_win,P24182,vanilla,,148,1,4,P24182|vanilla||seed-148|sample-4,1,0,0,95.7921,0.92,3.9554,1.04,0.0,0.93628,0.99336,0.92398,state2(2V5A_A),1,0,1
+far_only_win,P24182,vanilla,,148,2,1,P24182|vanilla||seed-148|sample-1,0,0,1,95.7917,0.95,3.2033,0.93,0.0729,0.9931,0.91044,0.92398,state1(1BNC_B),1,0,1
+far_only_win,P24182,vanilla,,148,3,3,P24182|vanilla||seed-148|sample-3,0,0,0,95.7686,0.94,3.2228,1.11,0.0655,0.98927,0.91681,0.92398,state1(1BNC_B),1,0,1
+far_only_win,P24182,vanilla,,148,4,0,P24182|vanilla||seed-148|sample-0,0,0,0,95.7414,0.92,3.9202,1.01,0.0,0.93501,0.99385,0.92398,state2(2V5A_A),1,0,1
+far_only_win,P24182,vanilla,,148,5,2,P24182|vanilla||seed-148|sample-2,0,1,0,95.7116,0.92,4.0864,0.99,0.0,0.93347,0.99459,0.92398,state2(2V5A_A),1,0,1
+r5_only_win,Q9SS90,vanilla,,112,1,4,Q9SS90|vanilla||seed-112|sample-4,1,0,0,68.0608,0.6,20.1148,1.69,0.0,0.9177,0.98859,0.91024,state2(6k85_B),1,1,0
+r5_only_win,Q9SS90,vanilla,,112,2,1,Q9SS90|vanilla||seed-112|sample-1,0,0,0,67.8561,0.6,19.8335,1.75,0.17835,0.91964,0.99649,0.91024,state2(6k85_B),1,1,0
+r5_only_win,Q9SS90,vanilla,,112,3,2,Q9SS90|vanilla||seed-112|sample-2,0,0,1,67.602,0.59,20.181,2.04,0.2748,0.91637,0.99045,0.91024,state2(6k85_B),1,1,0
+r5_only_win,Q9SS90,vanilla,,112,4,0,Q9SS90|vanilla||seed-112|sample-0,0,0,0,67.4052,0.59,20.2177,2.02,0.0677,0.92087,0.99135,0.91024,state2(6k85_B),1,1,0
+r5_only_win,Q9SS90,vanilla,,112,5,3,Q9SS90|vanilla||seed-112|sample-3,0,1,0,66.5756,0.58,20.7287,1.94,0.1031,0.95728,0.93971,0.91024,state1(6k8b_A),1,1,0

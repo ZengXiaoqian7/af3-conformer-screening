@@ -1,0 +1,9 @@
+uniprot_id,protein_name,mode,n_extra_refs,n_total_candidates,n_max_t1_t2_le_0p8,frac_max_t1_t2_le_0p8,n_union_any_extra_gt_0p9,frac_union_within_low_desig,n_multi_ref_intersection,n_remainder_unmatched_in_low_desig,top_hit_combinations
+Q9NR30,DDX21,vanilla,3,1000,1000,1.0,1000,1.0,0,0,6L5N:1000
+Q9NR30,DDX21,afsample2,3,1000,1000,1.0,641,0.641,0,359,6L5N:641
+Q9NR30,DDX21,msa_subsampling,3,1000,1000,1.0,925,0.925,0,75,6L5N:925
+Q9NR30,DDX21,clustering,3,1080,1080,1.0,798,0.73889,0,282,6L5N:798
+P98194,SPCA1,vanilla,9,1000,914,0.914,881,0.96389,0,33,8IWP:880; 8IWR:1
+P98194,SPCA1,afsample2,9,1000,523,0.523,297,0.56788,11,226,8IWP:282; 8IWR+8IWW:11; 8IWR:4
+P98194,SPCA1,msa_subsampling,9,1000,922,0.922,579,0.62798,3,343,8IWP:572; 8IWR:4; 8IWR+8IWW:3
+P98194,SPCA1,clustering,9,3615,2182,0.6036,974,0.44638,77,1208,8IWP:847; 8IWR+8IWW:77; 8IWR:50

@@ -1,0 +1,220 @@
+{
+  "resolver_policy": "protein_uniprot_aware_auth_then_label",
+  "n_mapped_uniprot": 107,
+  "n_mapped_rcsb_matched_proteins": 106,
+  "n_proteins_both_chains_match_uniprot": 100,
+  "n_chains_direct_match_of_214": 206,
+  "n_chains_fixed_auth_to_label": 5,
+  "n_actual_cif_verified": 3,
+  "n_edges_uniprot_30_80": 9,
+  "n_edges_uniprot_40_80": 2,
+  "n_edges_rcsb_matched_chain_30_80": 7,
+  "n_edges_union_30_80": 10,
+  "schemes": {
+    "pdb_only_ref_2026": {
+      "description": "共享PDB参考分量（原103分量对照）",
+      "n_proteins_mapped": 107,
+      "n_components": 103,
+      "n_multi_protein_components": 4,
+      "max_component_size": 2,
+      "multi_protein_components": [
+        [
+          "F1NCD6",
+          "Q9DA75"
+        ],
+        [
+          "G2QNH0",
+          "P18238"
+        ],
+        [
+          "P69801",
+          "P69805"
+        ],
+        [
+          "Q9WYC3",
+          "Q9WYC4"
+        ]
+      ],
+      "fold_sizes": [
+        22,
+        21,
+        22,
+        21,
+        21
+      ],
+      "min_fold_size": 21,
+      "feasible_equal_quota_K_max": 105,
+      "n_proteins_fold_id_changed_vs_pdb2026": 0,
+      "co_fold_pair_jaccard_vs_pdb2026": 1.0
+    },
+    "hom30_cov80_union_pdb_2026": {
+      "description": "主口径：UniProt代理 30%一致性+双向>=80%覆盖 ∪ 共享PDB (seed=2026)",
+      "n_proteins_mapped": 107,
+      "n_components": 99,
+      "n_multi_protein_components": 5,
+      "max_component_size": 5,
+      "multi_protein_components": [
+        [
+          "M1VAN7",
+          "P60752",
+          "Q72J05",
+          "Q9WYC3",
+          "Q9WYC4"
+        ],
+        [
+          "F1NCD6",
+          "Q9DA75"
+        ],
+        [
+          "G2QNH0",
+          "P18238"
+        ],
+        [
+          "P02911",
+          "P0AEQ3"
+        ],
+        [
+          "P69801",
+          "P69805"
+        ]
+      ],
+      "fold_sizes": [
+        22,
+        22,
+        21,
+        21,
+        21
+      ],
+      "min_fold_size": 21,
+      "feasible_equal_quota_K_max": 105,
+      "n_proteins_fold_id_changed_vs_pdb2026": 83,
+      "co_fold_pair_jaccard_vs_pdb2026": 0.0975
+    },
+    "hom30_cov80_union_pdb_2027": {
+      "description": "换折灵敏度：UniProt代理 30%一致性+双向>=80%覆盖 ∪ 共享PDB (seed=2027)",
+      "n_proteins_mapped": 107,
+      "n_components": 99,
+      "n_multi_protein_components": 5,
+      "max_component_size": 5,
+      "multi_protein_components": [
+        [
+          "M1VAN7",
+          "P60752",
+          "Q72J05",
+          "Q9WYC3",
+          "Q9WYC4"
+        ],
+        [
+          "F1NCD6",
+          "Q9DA75"
+        ],
+        [
+          "G2QNH0",
+          "P18238"
+        ],
+        [
+          "P02911",
+          "P0AEQ3"
+        ],
+        [
+          "P69801",
+          "P69805"
+        ]
+      ],
+      "fold_sizes": [
+        22,
+        22,
+        21,
+        21,
+        21
+      ],
+      "min_fold_size": 21,
+      "feasible_equal_quota_K_max": 105,
+      "n_proteins_fold_id_changed_vs_pdb2026": 90,
+      "co_fold_pair_jaccard_vs_pdb2026": 0.1036
+    },
+    "hom40_cov80_union_pdb_2026": {
+      "description": "40%灵敏度：UniProt代理 40%一致性+双向>=80%覆盖 ∪ 共享PDB (seed=2026)",
+      "n_proteins_mapped": 107,
+      "n_components": 103,
+      "n_multi_protein_components": 4,
+      "max_component_size": 2,
+      "multi_protein_components": [
+        [
+          "F1NCD6",
+          "Q9DA75"
+        ],
+        [
+          "G2QNH0",
+          "P18238"
+        ],
+        [
+          "P69801",
+          "P69805"
+        ],
+        [
+          "Q9WYC3",
+          "Q9WYC4"
+        ]
+      ],
+      "fold_sizes": [
+        22,
+        22,
+        21,
+        21,
+        21
+      ],
+      "min_fold_size": 21,
+      "feasible_equal_quota_K_max": 105,
+      "n_proteins_fold_id_changed_vs_pdb2026": 92,
+      "co_fold_pair_jaccard_vs_pdb2026": 0.1109
+    },
+    "hom30_uniprot_or_rcsb_union_pdb_2026": {
+      "description": "保守并集：UniProt或RCSB参考链 30%+>=80% ∪ 共享PDB (seed=2026)",
+      "n_proteins_mapped": 107,
+      "n_components": 98,
+      "n_multi_protein_components": 6,
+      "max_component_size": 5,
+      "multi_protein_components": [
+        [
+          "M1VAN7",
+          "P60752",
+          "Q72J05",
+          "Q9WYC3",
+          "Q9WYC4"
+        ],
+        [
+          "F1NCD6",
+          "Q9DA75"
+        ],
+        [
+          "G2QNH0",
+          "P18238"
+        ],
+        [
+          "P00766",
+          "P08709"
+        ],
+        [
+          "P02911",
+          "P0AEQ3"
+        ],
+        [
+          "P69801",
+          "P69805"
+        ]
+      ],
+      "fold_sizes": [
+        22,
+        22,
+        21,
+        21,
+        21
+      ],
+      "min_fold_size": 21,
+      "feasible_equal_quota_K_max": 105,
+      "n_proteins_fold_id_changed_vs_pdb2026": 89,
+      "co_fold_pair_jaccard_vs_pdb2026": 0.103
+    }
+  }
+}

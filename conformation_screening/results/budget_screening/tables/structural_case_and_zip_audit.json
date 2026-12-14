@@ -1,0 +1,321 @@
+{
+  "structure_zip_scan": {
+    "total_zip_files": 864,
+    "core4_mode_cif_files": 344,
+    "non_core4_files_bioemu_or_altmask": 520,
+    "unmapped_core4_files": 0,
+    "unique_core4_groups_with_any_coord": 269,
+    "groups_with_ge2_samples_in_zip": 45,
+    "groups_with_both_r5_and_far_in_zip": 58,
+    "groups_with_Y5_ne_Yf_and_any_coord": 8,
+    "groups_with_Y5_ne_Yf_and_BOTH_r5_and_far_in_zip": 0
+  },
+  "four_mode_win_counts": {
+    "vanilla": {
+      "raw_far_only_win": 256,
+      "raw_r5_only_win": 82
+    },
+    "afsample2": {
+      "raw_far_only_win": 339,
+      "raw_r5_only_win": 110
+    },
+    "msa_subsampling": {
+      "raw_far_only_win": 325,
+      "raw_r5_only_win": 139
+    },
+    "clustering": {
+      "raw_far_only_win": 478,
+      "raw_r5_only_win": 232
+    }
+  },
+  "chosen_real_cases": {
+    "far_only_win": {
+      "uniprot_id": "P24182",
+      "mode": "vanilla",
+      "condition": "",
+      "seed": 148,
+      "group_index": 9947,
+      "state_1_id": "1BNC_B",
+      "state_2_id": "2V5A_A",
+      "ref_tm_12": 0.8794,
+      "ref_tm_21": 0.92398,
+      "tau": 0.92398,
+      "r1_sample": 4,
+      "r5_sample": 2,
+      "far_sample": 1,
+      "far_plddt_rank": 2,
+      "G_d000": 1,
+      "Y_r5_d000": 0,
+      "Y_far_d000": 1,
+      "r1_TM_gap": 0.05708,
+      "r5_TM_gap": 0.06112,
+      "far_TM_gap": 0.08266,
+      "threshold_sensitivity": {
+        "delta_0.00": {
+          "G": 1,
+          "Y_r5": 0,
+          "Y_far": 1,
+          "states_r1_r5_far": [
+            2,
+            2,
+            1
+          ],
+          "protein_n_G1": 188,
+          "protein_n_r5_only_win": 0,
+          "protein_n_far_only_win": 62
+        },
+        "delta_0.02": {
+          "G": 1,
+          "Y_r5": 0,
+          "Y_far": 1,
+          "states_r1_r5_far": [
+            2,
+            2,
+            1
+          ],
+          "protein_n_G1": 187,
+          "protein_n_r5_only_win": 0,
+          "protein_n_far_only_win": 59
+        },
+        "delta_0.05": {
+          "G": 1,
+          "Y_r5": 0,
+          "Y_far": 1,
+          "states_r1_r5_far": [
+            2,
+            2,
+            1
+          ],
+          "protein_n_G1": 181,
+          "protein_n_r5_only_win": 0,
+          "protein_n_far_only_win": 36
+        }
+      },
+      "D_5": 0.0,
+      "D_far": 0.0729,
+      "Q_5": 0.92,
+      "Q_far": 0.92,
+      "S_5": 0.0,
+      "S_f": 0.06707,
+      "r1_state": 2,
+      "r5_state": 2,
+      "far_state": 1,
+      "selection_rationale": "vanilla模式中最大正向贡献蛋白P24182（ΔW=+0.310）内，r1与r5显式落入同一态而中间名次far高质量命中另一态的代表真实同组；三者参考态TM间隔均≥0.057，故在δ∈{0,0.02,0.05}全部三个阈值下(G,Y5,Yf)=(1,0,1)稳健成立。"
+    },
+    "r5_only_win": {
+      "uniprot_id": "Q9SS90",
+      "mode": "vanilla",
+      "condition": "",
+      "seed": 112,
+      "group_index": 20311,
+      "state_1_id": "6k8b_A",
+      "state_2_id": "6k85_B",
+      "ref_tm_12": 0.90412,
+      "ref_tm_21": 0.91024,
+      "tau": 0.91024,
+      "r1_sample": 4,
+      "r5_sample": 3,
+      "far_sample": 2,
+      "far_plddt_rank": 3,
+      "G_d000": 1,
+      "Y_r5_d000": 1,
+      "Y_far_d000": 0,
+      "r1_TM_gap": 0.07089,
+      "r5_TM_gap": 0.01757,
+      "far_TM_gap": 0.07408,
+      "threshold_sensitivity": {
+        "delta_0.00": {
+          "G": 1,
+          "Y_r5": 1,
+          "Y_far": 0,
+          "states_r1_r5_far": [
+            2,
+            1,
+            2
+          ],
+          "protein_n_G1": 36,
+          "protein_n_r5_only_win": 13,
+          "protein_n_far_only_win": 0
+        },
+        "delta_0.02": {
+          "G": 0,
+          "Y_r5": 0,
+          "Y_far": 0,
+          "states_r1_r5_far": [
+            2,
+            0,
+            2
+          ],
+          "protein_n_G1": 17,
+          "protein_n_r5_only_win": 5,
+          "protein_n_far_only_win": 0
+        },
+        "delta_0.05": {
+          "G": 0,
+          "Y_r5": 0,
+          "Y_far": 0,
+          "states_r1_r5_far": [
+            2,
+            0,
+            2
+          ],
+          "protein_n_G1": 0,
+          "protein_n_r5_only_win": 0,
+          "protein_n_far_only_win": 0
+        }
+      },
+      "D_5": 0.1031,
+      "D_far": 0.2748,
+      "Q_5": 0.58,
+      "Q_far": 0.59,
+      "S_5": 0.0598,
+      "S_f": 0.16213,
+      "r1_state": 2,
+      "r5_state": 1,
+      "far_state": 2,
+      "selection_rationale": "vanilla模式中最大负向贡献蛋白Q9SS90（ΔW=-0.065）内，δ=0时r1与r5命中双态而far预测间距离更大（D_far=0.2748 vs D_5=0.1031）却仍归类为同态6k85_B的代表真实同组（无同组三维坐标，不推断具体偏离区域）；需特别注意r5对双参考态TM间隔仅0.01757（0.95728 vs 0.93971），δ≥0.02时该组(G,Y5,Yf)由(1,1,0)变为(0,0,0)，全蛋白r5独赢组数由13→5→0，属于对判定阈值敏感的边界审计案例。"
+    }
+  },
+  "p71447_audit": {
+    "enzyme_name_zh": "β-磷酸葡萄糖变位酶（β-phosphoglucomutase, β-PGM, pgmB, Lactococcus lactis）",
+    "vanilla_seed139_r5_eq_far": true,
+    "vanilla_seed139_r5_sample_id": 2,
+    "residue_54_verified": "Gln54",
+    "key_exp_vs_pred_metrics": {
+      "SASA7_d3": {
+        "metric": "SASA7_d3",
+        "unit": "A^2",
+        "exp_2WFA_open_altA": "279.9745",
+        "exp_2WF5_closed_altA": "136.8175",
+        "exp_diff_open_minus_closed_altA": "143.157",
+        "exp_diff_altB": "145.1114",
+        "exp_diff_common_atoms": "143.157",
+        "pred_example_open": "291.3336",
+        "pred_example_closed": "127.6264",
+        "pred_example_diff": "163.7072",
+        "pred_sel10_open_median": "302.2455",
+        "pred_sel10_open_IQR": "14.2514",
+        "pred_sel10_closed_median": "128.9427",
+        "pred_sel10_closed_IQR": "8.8047",
+        "pred_sel_median_diff": "173.3028",
+        "pred_excl_examples_median_diff": "175.0793",
+        "pred_minus_exp_diff_bias": "30.1458"
+      },
+      "SASA8_with_Ser114_d3": {
+        "metric": "SASA8_with_Ser114_d3",
+        "unit": "A^2",
+        "exp_2WFA_open_altA": "285.6965",
+        "exp_2WF5_closed_altA": "140.3076",
+        "exp_diff_open_minus_closed_altA": "145.3889",
+        "exp_diff_altB": "146.9935",
+        "exp_diff_common_atoms": "145.3889",
+        "pred_example_open": "295.0551",
+        "pred_example_closed": "130.6602",
+        "pred_example_diff": "164.3949",
+        "pred_sel10_open_median": "310.4189",
+        "pred_sel10_open_IQR": "19.1901",
+        "pred_sel10_closed_median": "131.9069",
+        "pred_sel10_closed_IQR": "9.1417",
+        "pred_sel_median_diff": "178.5121",
+        "pred_excl_examples_median_diff": "180.6108",
+        "pred_minus_exp_diff_bias": "33.1232"
+      },
+      "SASA_Lys145_d3": {
+        "metric": "SASA_Lys145_d3",
+        "unit": "A^2",
+        "exp_2WFA_open_altA": "46.9922",
+        "exp_2WF5_closed_altA": "5.3706",
+        "exp_diff_open_minus_closed_altA": "41.6216",
+        "exp_diff_altB": "40.4362",
+        "exp_diff_common_atoms": "41.6216",
+        "pred_example_open": "48.7017",
+        "pred_example_closed": "7.6484",
+        "pred_example_diff": "41.0533",
+        "pred_sel10_open_median": "46.1084",
+        "pred_sel10_open_IQR": "2.6677",
+        "pred_sel10_closed_median": "6.6332",
+        "pred_sel10_closed_IQR": "1.324",
+        "pred_sel_median_diff": "39.4752",
+        "pred_excl_examples_median_diff": "39.623",
+        "pred_minus_exp_diff_bias": "-2.1464"
+      },
+      "SASA_Asp8_d3": {
+        "metric": "SASA_Asp8_d3",
+        "unit": "A^2",
+        "exp_2WFA_open_altA": "9.5165",
+        "exp_2WF5_closed_altA": "8.7133",
+        "exp_diff_open_minus_closed_altA": "0.8032",
+        "exp_diff_altB": "0.8032",
+        "exp_diff_common_atoms": "0.8032",
+        "pred_example_open": "11.1238",
+        "pred_example_closed": "5.4994",
+        "pred_example_diff": "5.6244",
+        "pred_sel10_open_median": "11.5961",
+        "pred_sel10_open_IQR": "0.7911",
+        "pred_sel10_closed_median": "6.4267",
+        "pred_sel10_closed_IQR": "1.3295",
+        "pred_sel_median_diff": "5.1694",
+        "pred_excl_examples_median_diff": "4.7848",
+        "pred_minus_exp_diff_bias": "4.3662"
+      },
+      "domain_occlusion_sum7_d3": {
+        "metric": "domain_occlusion_sum7_d3",
+        "unit": "A^2",
+        "exp_2WFA_open_altA": "150.9677",
+        "exp_2WF5_closed_altA": "273.824",
+        "exp_diff_open_minus_closed_altA": "-122.8563",
+        "exp_diff_altB": "-116.6047",
+        "exp_diff_common_atoms": "-122.8563",
+        "pred_example_open": "142.025",
+        "pred_example_closed": "273.5994",
+        "pred_example_diff": "-131.5744",
+        "pred_sel10_open_median": "152.8188",
+        "pred_sel10_open_IQR": "8.1011",
+        "pred_sel10_closed_median": "271.9254",
+        "pred_sel10_closed_IQR": "6.4929",
+        "pred_sel_median_diff": "-119.1066",
+        "pred_excl_examples_median_diff": "-117.596",
+        "pred_minus_exp_diff_bias": "3.7497"
+      },
+      "Asp8_Arg49_ca_A": {
+        "metric": "Asp8_Arg49_ca_A",
+        "unit": "A",
+        "exp_2WFA_open_altA": "19.2808",
+        "exp_2WF5_closed_altA": "15.4489",
+        "exp_diff_open_minus_closed_altA": "3.8319",
+        "exp_diff_altB": "3.8319",
+        "exp_diff_common_atoms": "3.8319",
+        "pred_example_open": "19.261",
+        "pred_example_closed": "15.2291",
+        "pred_example_diff": "4.0319",
+        "pred_sel10_open_median": "19.2372",
+        "pred_sel10_open_IQR": "0.4647",
+        "pred_sel10_closed_median": "15.2231",
+        "pred_sel10_closed_IQR": "0.0995",
+        "pred_sel_median_diff": "4.0141",
+        "pred_excl_examples_median_diff": "3.9963",
+        "pred_minus_exp_diff_bias": "0.1822"
+      },
+      "Gln54_Lys145_ca_A": {
+        "metric": "Gln54_Lys145_ca_A",
+        "unit": "A",
+        "exp_2WFA_open_altA": "22.5246",
+        "exp_2WF5_closed_altA": "14.3459",
+        "exp_diff_open_minus_closed_altA": "8.1787",
+        "exp_diff_altB": "8.1787",
+        "exp_diff_common_atoms": "8.1787",
+        "pred_example_open": "22.6576",
+        "pred_example_closed": "14.4214",
+        "pred_example_diff": "8.2362",
+        "pred_sel10_open_median": "22.0336",
+        "pred_sel10_open_IQR": "0.7909",
+        "pred_sel10_closed_median": "14.3978",
+        "pred_sel10_closed_IQR": "0.1377",
+        "pred_sel_median_diff": "7.6358",
+        "pred_excl_examples_median_diff": "7.6262",
+        "pred_minus_exp_diff_bias": "-0.5429"
+      }
+    }
+  },
+  "extra_states_scope_guard": "额外实验参考态仅覆盖 2/107 个蛋白（DDX21=Q9NR30, SPCA1=P98194），主库 G 与 Y 保持不变，禁止外推其余 105 蛋白或催化活性；DDX21 100% 单候选命中 6L5N 仅限 vanilla 默认模式。"
+}

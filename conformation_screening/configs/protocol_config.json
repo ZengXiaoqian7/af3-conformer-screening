@@ -1,0 +1,186 @@
+{
+  "study_title_zh": "从置信度排序到构象覆盖——AlphaFold3 多候选结构筛选的失效机制与评价边界",
+  "talk_title_zh": "AlphaFold3 给出了五个结构，为什么最后一名可能比第二名更值得看？",
+  "study_nature": "已审阅探索结果后的探索性复核研究（Exploratory Verification; non-preregistered）",
+  "output_root": "/Users/zzzz/Downloads/大三上课程/生物信息学/AF3_project/conformation_screening",
+  "legacy_root_preserved_readonly": "/Users/zzzz/Downloads/大三上课程/生物信息学/AF3_project",
+  "modes_all": [
+    "vanilla",
+    "afsample2",
+    "msa_subsampling",
+    "clustering"
+  ],
+  "runtime_limits": {
+    "blas_threads": 1,
+    "max_workers": 4,
+    "max_total_concurrency": 4
+  },
+  "environment": {
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python_executable": "/opt/anaconda3/bin/python3",
+    "python_version": "3.13.5",
+    "cpu_count": 10,
+    "numpy_version": "2.1.3",
+    "scipy_version": "1.15.3",
+    "pandas_version": "2.2.3",
+    "sklearn_version": "1.6.1",
+    "torch_version": "2.8.0",
+    "matplotlib_version": "3.10.0"
+  },
+  "protocol": {
+    "n_proteins": 107,
+    "n_components_expected": 103,
+    "n_doubleton_components_expected": 4,
+    "n_candidates_per_group": 5,
+    "tm_min_threshold": 0.8,
+    "primary_delta": 0.0,
+    "sensitivity_deltas": [
+      0.0,
+      0.02,
+      0.05
+    ],
+    "distance_definition": "D_ij = max(0.0, 1.0 - 0.5*(TM_ij + TM_ji)), diagonal=0.0; D_raw also archived",
+    "tie_break_primary_seed": 20261213,
+    "tie_break_sensitivity_seeds": [
+      20261213,
+      20261214,
+      20261215,
+      20261216,
+      20261217
+    ],
+    "budget_tie_primary_seed": 13344,
+    "budget_tie_sensitivity_seeds": [
+      13344,
+      13345,
+      13346,
+      13347,
+      13348
+    ],
+    "simulation_seed": 12345,
+    "n_simulation_rounds": 10000,
+    "simulation_chunk_rounds": 500,
+    "cv_outer_folds": 5,
+    "cv_outer_seed": 2026,
+    "cv_alt_seed": 2027,
+    "cv_inner_folds": 4,
+    "within_fold_k": 4,
+    "within_fold_total_k": 20,
+    "global_focus_ks": [
+      5,
+      10,
+      21,
+      32,
+      107
+    ],
+    "bootstrap_n_resamples": 2000,
+    "bootstrap_seed": 27182,
+    "perm_n_repeats": 200,
+    "perm_seed": 54321,
+    "deepsets_init_seeds": [
+      101,
+      202,
+      303
+    ],
+    "deepsets_val_split_seed": 7777,
+    "deepsets_batch_seed": 8888,
+    "deepsets_dropout_seed": 9999,
+    "weighting": "Per mode, protein p with n_p groups gets weight w = 1/n_p per group (total W=107).",
+    "external_afsample3_expected_targets": 334,
+    "p71447_experimental_pdbs": [
+      "2WFA",
+      "2WF5"
+    ],
+    "extra_ref_pdbs": {
+      "Q9NR30": "6L5N",
+      "P98194": "8IWP",
+      "P98194_singleton": "8IWR"
+    }
+  },
+  "literature_verified": {
+    "primary_dataset_paper": {
+      "authors": [
+        "Samuel Eriksson Lidbrink",
+        "Ivan Nissen",
+        "Jonathan Kenichi Ahrlind",
+        "Rebecca J. Howard",
+        "Erik Lindahl"
+      ],
+      "title": "Several multiple sequence alignment-perturbing methods enhance AlphaFold3 sampling of alternative protein states",
+      "journal": "Communications Chemistry",
+      "volume": 9,
+      "article_number": 300,
+      "year": 2026,
+      "doi": "10.1038/s42004-026-02198-x",
+      "pmcid": "PMC13588791",
+      "author_correction_doi": "10.1038/s42004-026-02247-5",
+      "author_correction_article": 320,
+      "zenodo_record": "https://zenodo.org/records/20624715",
+      "zenodo_license": "CC BY-NC-SA 4.0"
+    },
+    "external_dataset_paper": {
+      "authors": [
+        "Yogesh Kalakoti",
+        "Alexander Korsunsky",
+        "Björn Wallner"
+      ],
+      "title": "AFsample3 generates and selects multiple conformational states with AlphaFold3",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "doi": "10.1038/s42003-026-11284-8",
+      "zenodo_record": "https://zenodo.org/records/22669617"
+    }
+  },
+  "legacy_script_audit": [
+    {
+      "legacy_script": "scripts/00_audit_external.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    },
+    {
+      "legacy_script": "scripts/01_freeze_spec_and_p01308.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    },
+    {
+      "legacy_script": "scripts/02_build_cache_and_folds.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    },
+    {
+      "legacy_script": "scripts/03_reproduce_phenomena.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    },
+    {
+      "legacy_script": "scripts/04_train_verifiers.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    },
+    {
+      "legacy_script": "scripts/04b_set_capacity_ladder.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    },
+    {
+      "legacy_script": "scripts/05_robustness_and_cases.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    },
+    {
+      "legacy_script": "scripts/05b_render_fig07.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    },
+    {
+      "legacy_script": "scripts/06_verify_deliverables.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    },
+    {
+      "legacy_script": "scripts/07_generate_pub_figures.py",
+      "writes_to_legacy_root": true,
+      "action": "DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/."
+    }
+  ]
+}

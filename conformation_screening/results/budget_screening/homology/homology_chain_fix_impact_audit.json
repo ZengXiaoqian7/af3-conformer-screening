@@ -1,0 +1,136 @@
+{
+  "pre_fix_baseline_mode": "dynamically_reconstructed_legacy_auth_first_from_rcsb_entities",
+  "n_chains_fixed_auth_to_label": 5,
+  "n_chains_direct_match_before_fix": 201,
+  "n_chains_direct_match_after_fix": 206,
+  "n_proteins_both_chains_match_before_fix": 95,
+  "n_proteins_both_chains_match_after_fix": 100,
+  "n_proteins_ge1_chain_match_after_fix": 106,
+  "n_nonprotein_chains_before_fix": 1,
+  "n_nonprotein_chains_after_fix": 0,
+  "n_rcsb_30_80_edges_before_fix": 10,
+  "n_rcsb_30_80_edges_after_fix": 7,
+  "n_union_30_80_edges_before_fix": 10,
+  "n_union_30_80_edges_after_fix": 10,
+  "n_union_components_before_fix": 98,
+  "n_union_components_after_fix": 98,
+  "scheme_fold_diff_pre_fix_vs_post_fix": {
+    "pdb_only_ref_2026": {
+      "components_identical": true,
+      "folds_identical": true,
+      "n_fold_diffs": 0
+    },
+    "hom30_cov80_union_pdb_2026": {
+      "components_identical": true,
+      "folds_identical": true,
+      "n_fold_diffs": 0
+    },
+    "hom30_cov80_union_pdb_2027": {
+      "components_identical": true,
+      "folds_identical": true,
+      "n_fold_diffs": 0
+    },
+    "hom40_cov80_union_pdb_2026": {
+      "components_identical": true,
+      "folds_identical": true,
+      "n_fold_diffs": 0
+    },
+    "hom30_uniprot_or_rcsb_union_pdb_2026": {
+      "components_identical": true,
+      "folds_identical": true,
+      "n_fold_diffs": 0
+    }
+  },
+  "all_schemes_folds_identical_pre_fix_vs_post_fix": true,
+  "all_schemes_folds_identical_to_disk_previous": true,
+  "exclusion_sensitivity_fixed_folds": {
+    "vanilla": {
+      "exclude_12_flagged_95prot": {
+        "n_proteins": 95,
+        "S5_r5_K20": 7.0931,
+        "Sf_far_K20": 6.4506,
+        "Delta_K20": -0.6425,
+        "S5_r5_K50": 8.7818,
+        "Sf_far_K50": 9.2249,
+        "Delta_K50": 0.4431,
+        "Delta50_minus_Delta20": 1.0856
+      },
+      "exclude_Q72J05_106prot": {
+        "n_proteins": 106,
+        "S5_r5_K20": 8.0192,
+        "Sf_far_K20": 7.3734,
+        "Delta_K20": -0.6458,
+        "S5_r5_K50": 10.3368,
+        "Sf_far_K50": 11.0941,
+        "Delta_K50": 0.7573,
+        "Delta50_minus_Delta20": 1.4031
+      }
+    },
+    "afsample2": {
+      "exclude_12_flagged_95prot": {
+        "n_proteins": 95,
+        "S5_r5_K20": 7.8372,
+        "Sf_far_K20": 7.2023,
+        "Delta_K20": -0.6349,
+        "S5_r5_K50": 11.064,
+        "Sf_far_K50": 11.5172,
+        "Delta_K50": 0.4532,
+        "Delta50_minus_Delta20": 1.0881
+      },
+      "exclude_Q72J05_106prot": {
+        "n_proteins": 106,
+        "S5_r5_K20": 8.0227,
+        "Sf_far_K20": 7.189,
+        "Delta_K20": -0.8337,
+        "S5_r5_K50": 12.1112,
+        "Sf_far_K50": 12.5904,
+        "Delta_K50": 0.4792,
+        "Delta50_minus_Delta20": 1.3129
+      }
+    },
+    "msa_subsampling": {
+      "exclude_12_flagged_95prot": {
+        "n_proteins": 95,
+        "S5_r5_K20": 8.2171,
+        "Sf_far_K20": 7.4352,
+        "Delta_K20": -0.7819,
+        "S5_r5_K50": 10.5434,
+        "Sf_far_K50": 10.9369,
+        "Delta_K50": 0.3935,
+        "Delta50_minus_Delta20": 1.1754
+      },
+      "exclude_Q72J05_106prot": {
+        "n_proteins": 106,
+        "S5_r5_K20": 8.7629,
+        "Sf_far_K20": 7.7656,
+        "Delta_K20": -0.9973,
+        "S5_r5_K50": 12.012,
+        "Sf_far_K50": 12.5024,
+        "Delta_K50": 0.4904,
+        "Delta50_minus_Delta20": 1.4877
+      }
+    },
+    "clustering": {
+      "exclude_12_flagged_95prot": {
+        "n_proteins": 95,
+        "S5_r5_K20": 8.1198,
+        "Sf_far_K20": 7.1708,
+        "Delta_K20": -0.949,
+        "S5_r5_K50": 12.0465,
+        "Sf_far_K50": 12.2183,
+        "Delta_K50": 0.1718,
+        "Delta50_minus_Delta20": 1.1208
+      },
+      "exclude_Q72J05_106prot": {
+        "n_proteins": 106,
+        "S5_r5_K20": 8.5339,
+        "Sf_far_K20": 7.3171,
+        "Delta_K20": -1.2168,
+        "S5_r5_K50": 13.6443,
+        "Sf_far_K50": 13.8361,
+        "Delta_K50": 0.1918,
+        "Delta50_minus_Delta20": 1.4086
+      }
+    }
+  }
+}

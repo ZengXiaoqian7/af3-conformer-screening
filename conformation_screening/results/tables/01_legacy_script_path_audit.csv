@@ -1,0 +1,11 @@
+legacy_script,writes_to_legacy_root,action
+scripts/00_audit_external.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.
+scripts/01_freeze_spec_and_p01308.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.
+scripts/02_build_cache_and_folds.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.
+scripts/03_reproduce_phenomena.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.
+scripts/04_train_verifiers.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.
+scripts/04b_set_capacity_ladder.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.
+scripts/05_robustness_and_cases.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.
+scripts/05b_render_fig07.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.
+scripts/06_verify_deliverables.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.
+scripts/07_generate_pub_figures.py,True,DO NOT RE-RUN; preserved read-only. All new code writes strictly inside conformation_screening/.

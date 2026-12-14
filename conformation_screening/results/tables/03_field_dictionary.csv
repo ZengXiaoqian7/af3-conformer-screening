@@ -1,0 +1,11 @@
+field,source,scope,dtype,role
+uniprot_id,protein_data.pkl,protein (107),str,ID/grouping only (forbidden in features)
+state_1_id / state_2_id,protein_data.pkl,protein (107),str,Reference PDB+chain & component linking (forbidden in features)
+reference_tm_score_to_each_other,protein_data.pkl,protein (107 x 2),float64,"Bidirectional t12, t21 for tau=max(0.8,t12,t21) (forbidden in features)"
+average_pLDDT,confidence_scores,"candidate (547,850)",float64->float32,Rank r1..r5 & model input
+pTM,confidence_scores,"candidate (547,850)",float64->float32,Quality weight Q & model input
+average_PAE,confidence_scores,"candidate (547,850)",float64->float32,Model input
+molprobity,molprobity_scores,"candidate (547,850)",float64,Task 09 local stereochemical diagnostic only (not in models)
+prediction_pairwise_tm_scores,protein_data.pkl,"group (109,570 x 5 x 5)",float64,Directed 25-element intra-group TM matrix -> D_raw & D_clip
+tm_ref1 / tm_ref2,mode_data StateStats,"candidate (547,850)",float64,"Ground-truth labels G, Y (strictly isolated from deployment/features)"
+other_references_mode_data,protein_data.pkl,P98194 (9 refs) & Q9NR30 (3 refs),float64,Task 14 extra-state evaluation sensitivity only

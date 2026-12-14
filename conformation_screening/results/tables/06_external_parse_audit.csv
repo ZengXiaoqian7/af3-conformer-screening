@@ -1,0 +1,7 @@
+dset,method,total_rows_all_targets,unparsed_rows,duplicate_keys,bad_groups_ne5_distinct,targets_01245_all,groups_01245_all,targets_01245_kept,groups_01245_kept,kept_targets_count,kept_targets_not_200grp_1000row
+cfold,AF3vanilla,238000,0,0,0,132,26400,125,25000,226,0
+cfold,AFsample3,238000,0,0,0,132,26400,125,25000,226,0
+fold-switches,AF3vanilla,92000,0,0,0,0,0,0,0,92,0
+fold-switches,AFsample3,92000,0,0,0,0,0,0,0,92,0
+tp16,AF3vanilla,16000,0,0,0,0,0,0,0,16,0
+tp16,AFsample3,16000,0,0,0,0,0,0,0,16,0

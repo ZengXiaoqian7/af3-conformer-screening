@@ -1,0 +1,253 @@
+{
+  "study_phase": "第二轮数值研究（已审阅首轮结果后的探索性复核；所有对照方向、预算点与种子先于本轮计算冻结）",
+  "project_root": "/Users/zzzz/Downloads/大三上课程/生物信息学/AF3_project",
+  "conformation_screening_root": "/Users/zzzz/Downloads/大三上课程/生物信息学/AF3_project/conformation_screening",
+  "output_root": "/Users/zzzz/Downloads/大三上课程/生物信息学/AF3_project/conformation_screening/results/budget_screening",
+  "reused_validated_caches": [
+    "results/cache/mode_{mode}_float64.npz",
+    "results/cache/features_{mode}_float32.npz",
+    "results/cache/schedule_{mode}_int32.npz",
+    "results/cache/oof_scores_{mode}_float64.npz",
+    "results/cache/frozen_source_models.pkl",
+    "results/cache/extra_refs_float64.npz",
+    "results/cache/p71447_pymol_raw.json"
+  ],
+  "modes": [
+    "vanilla",
+    "afsample2",
+    "msa_subsampling",
+    "clustering"
+  ],
+  "deferred_tasks": {
+    "task_13_model_capacity_ladder": "暂缓；保留既有 DeepSets_ens3 作为对照",
+    "task_16_external_continuous_tm_rmsd": "暂缓",
+    "formal_plots_report_pptx_packaging": "本轮严格禁止；简报交付后暂停等待 Codex 独立审阅与授权"
+  },
+  "budget_crossing_protocol": {
+    "within_fold_equal_quota_k_per_fold": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "within_fold_equal_quota_K_grid": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105
+    ],
+    "full_review_endpoint_K": 107,
+    "focus_K_bootstrap": [
+      10,
+      20,
+      35,
+      50,
+      70
+    ],
+    "interaction_and_cross_budget_K": [
+      20,
+      50
+    ],
+    "primary_contrasts": [
+      "Delta(K) = H(Sf, far, K) - H(S5, r5, K) = D(K) - A(K)",
+      "CrossBudget_Delta50_minus_Delta20 = Delta(50) - Delta(20) computed inside each bootstrap draw",
+      "Selection_C_minus_A = H(S5, far, K) - H(S5, r5, K)",
+      "Selection_D_minus_B = H(Sf, far, K) - H(Sf, r5, K)",
+      "Ranking_B_minus_A = H(Sf, r5, K) - H(S5, r5, K)",
+      "Ranking_D_minus_C = H(Sf, far, K) - H(S5, far, K)",
+      "Interaction_I = (D - B) - (C - A) = (D - C) - (B - A)",
+      "TwoPathAvg_Selection = 0.5 * ((C - A) + (D - B))",
+      "TwoPathAvg_Ranking = 0.5 * ((B - A) + (D - C))"
+    ],
+    "global_oof_K_range": [
+      0,
+      107
+    ],
+    "simulation_rounds_total": 10000,
+    "bootstrap_primary_B": 10000,
+    "bootstrap_reference_B": 2000,
+    "bootstrap_seed": 27182,
+    "bootstrap_rounds_subset_primary": [
+      0,
+      1000
+    ],
+    "bootstrap_rounds_subset_check": [
+      5000,
+      6000
+    ],
+    "cv_primary_seed": 2026,
+    "cv_alt_seed": 2027,
+    "sensitivity_deltas": [
+      0.0,
+      0.02,
+      0.05
+    ],
+    "selection_tie_seeds": [
+      20261213,
+      20261214,
+      20261215,
+      20261216,
+      20261217
+    ],
+    "budget_tie_seed": 13344
+  },
+  "nested_geometry_lr_protocol": {
+    "base_conf_features": "X_conf (15 dims: r1..r5 ordered strictly by average pLDDT -> pLDDT/100, pTM, PAE/30)",
+    "levels": [
+      {
+        "level": "L0_conf_0dist",
+        "n_pairs": 0,
+        "n_features": 15,
+        "added_distances": []
+      },
+      {
+        "level": "L1_conf_D5_1dist",
+        "n_pairs": 1,
+        "n_features": 16,
+        "added_distances": [
+          "D_r1_r5"
+        ]
+      },
+      {
+        "level": "L2_conf_4anchor",
+        "n_pairs": 4,
+        "n_features": 19,
+        "added_distances": [
+          "D_r1_r2",
+          "D_r1_r3",
+          "D_r1_r4",
+          "D_r1_r5"
+        ]
+      },
+      {
+        "level": "L3_conf_10all",
+        "n_pairs": 10,
+        "n_features": 25,
+        "added_distances": [
+          "D_r1_r2",
+          "D_r1_r3",
+          "D_r1_r4",
+          "D_r1_r5",
+          "D_r2_r3",
+          "D_r2_r4",
+          "D_r2_r5",
+          "D_r3_r4",
+          "D_r3_r5",
+          "D_r4_r5"
+        ]
+      }
+    ],
+    "targets": [
+      "Y_r5_d000",
+      "Y_far_clip_d000"
+    ],
+    "c_grid": [
+      0.05,
+      0.2,
+      1.0,
+      5.0
+    ],
+    "n_inner_splits": 4
+  },
+  "ability_and_calibration_protocol": {
+    "perm_n_repeats": 200,
+    "perm_seed": 54321,
+    "perm_budgets_K": [
+      20,
+      50
+    ],
+    "within_protein_auroc_min_counts": [
+      1,
+      5,
+      10
+    ],
+    "calibration_bins": [
+      [
+        0.0,
+        0.05
+      ],
+      [
+        0.05,
+        0.1
+      ],
+      [
+        0.1,
+        0.2
+      ],
+      [
+        0.2,
+        0.35
+      ],
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ],
+      [
+        0.7,
+        1.000001
+      ]
+    ],
+    "focus_direction_bin": {
+      "direction": "afsample2->clustering",
+      "bin": "[0.35,0.50)"
+    }
+  },
+  "homology_isolation_protocol": {
+    "alignment_algorithm": "Exact affine-gap local Smith-Waterman (BLOSUM62, gap_open=11, gap_extend=1); plus global Needleman-Wunsch sensitivity",
+    "identity_denominator": "n_ident / n_aligned_columns (including internal gaps inside the alignment)",
+    "bidirectional_coverage_min": 0.8,
+    "primary_identity_threshold": 0.3,
+    "sensitivity_identity_threshold": 0.4,
+    "clustering_rule": "Single-linkage connected components on homology edges unioned with shared-PDB edges (107 -> 103)",
+    "outer_folds": 5,
+    "outer_fold_seed": 2026,
+    "outer_fold_alt_seed": 2027
+  },
+  "risk_terminology": {
+    "G0_and_low_pTM_label": "未覆盖指定双态且第二候选低置信度 (G=0 ∩ pTM(c2)<0.5)",
+    "forbidden_overclaims": [
+      "折叠失败",
+      "垃圾结构"
+    ]
+  }
+}

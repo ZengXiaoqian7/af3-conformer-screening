@@ -1,0 +1,17 @@
+mode,tail_definition,n_groups_in_tail,W_tail,frozen_threshold,groups_tied_at_threshold,tail_signal_weighted_mean,G0_raw_cnt,G0_weighted_frac,G1_weighted_frac,Q_far_lt0p5_weighted_frac_in_tail,Q_r5_lt0p5_weighted_frac_in_tail
+vanilla,global_top10pct_D_far,2140,10.7,0.2693,2,0.34478,1233,0.576168,0.423832,0.286916,0.300935
+vanilla,global_top10pct_gap,2140,10.7,1.379972,1,2.40523,1054,0.492523,0.507477,0.133645,0.148131
+vanilla,per_protein_top10pct_D_far,2140,10.7,per_protein,per_protein,0.13533,1555,0.726636,0.273364,0.041589,0.04486
+vanilla,per_protein_top10pct_gap,2140,10.7,per_protein,per_protein,1.42027,1581,0.738785,0.261215,0.045327,0.049533
+afsample2,global_top10pct_D_far,2140,10.7,0.3042,2,0.3872,1590,0.742991,0.257009,0.563084,0.566355
+afsample2,global_top10pct_gap,2140,10.7,1.932124,1,3.04848,1141,0.533178,0.466822,0.235047,0.243925
+afsample2,per_protein_top10pct_D_far,2140,10.7,per_protein,per_protein,0.1856,1357,0.634112,0.365888,0.135981,0.137383
+afsample2,per_protein_top10pct_gap,2140,10.7,per_protein,per_protein,2.04705,1486,0.694393,0.305607,0.126636,0.130374
+msa_subsampling,global_top10pct_D_far,2140,10.7,0.2809,3,0.36129,1350,0.630841,0.369159,0.384112,0.373832
+msa_subsampling,global_top10pct_gap,2140,10.7,1.568137,1,2.40268,1050,0.490654,0.509346,0.123832,0.130841
+msa_subsampling,per_protein_top10pct_D_far,2140,10.7,per_protein,per_protein,0.16562,1427,0.666822,0.333178,0.094393,0.096262
+msa_subsampling,per_protein_top10pct_gap,2140,10.7,per_protein,per_protein,1.68456,1512,0.706542,0.293458,0.078505,0.081308
+clustering,global_top10pct_D_far,3381,10.704062,0.2849,1,0.36886,1824,0.678683,0.321317,0.436379,0.445248
+clustering,global_top10pct_gap,4342,10.701905,1.678543,1,2.65688,2021,0.518306,0.481694,0.194922,0.225848
+clustering,per_protein_top10pct_D_far,4538,10.699368,per_protein,per_protein,0.16634,3159,0.695699,0.304301,0.112851,0.115693
+clustering,per_protein_top10pct_gap,4538,10.699368,per_protein,per_protein,1.68706,3322,0.728675,0.271325,0.091666,0.096914

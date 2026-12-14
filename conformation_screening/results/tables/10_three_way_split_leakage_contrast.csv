@@ -1,0 +1,61 @@
+mode,model,split_unit,weighted_brier,weighted_AP,weighted_AUROC,unweighted_brier,unweighted_AP,unweighted_AUROC,global_hits_k21
+vanilla,"LR(D,Q) fixed C=1.0",1_random_row_5fold,0.06329,0.5795,0.9264,0.06329,0.5795,0.9264,10.0299
+vanilla,"LR(D,Q) fixed C=1.0",2_protein_id_legacy_5fold,0.074381,0.5063,0.9109,0.074381,0.5063,0.9109,9.8749
+vanilla,"LR(D,Q) fixed C=1.0",3_component_isolated_5fold,0.068858,0.5427,0.9137,0.068858,0.5427,0.9137,9.6444
+vanilla,LR(X_pair) fixed C=0.5,1_random_row_5fold,0.040358,0.8289,0.9535,0.040358,0.8289,0.9535,10.7279
+vanilla,LR(X_pair) fixed C=0.5,2_protein_id_legacy_5fold,0.067739,0.6126,0.9071,0.067739,0.6126,0.9071,9.2404
+vanilla,LR(X_pair) fixed C=0.5,3_component_isolated_5fold,0.056617,0.6892,0.9052,0.056617,0.6892,0.9052,9.0498
+vanilla,LR(X_all5) fixed C=0.5,1_random_row_5fold,0.034923,0.8505,0.9568,0.034923,0.8505,0.9568,10.7804
+vanilla,LR(X_all5) fixed C=0.5,2_protein_id_legacy_5fold,0.063906,0.662,0.9236,0.063906,0.662,0.9236,10.0098
+vanilla,LR(X_all5) fixed C=0.5,3_component_isolated_5fold,0.055613,0.7122,0.9243,0.055613,0.7122,0.9243,9.6673
+vanilla,HGBDT_shallow fixed,1_random_row_5fold,0.032257,0.8858,0.9685,0.032257,0.8858,0.9685,10.9973
+vanilla,HGBDT_shallow fixed,2_protein_id_legacy_5fold,0.062756,0.6422,0.8834,0.062756,0.6422,0.8834,9.0701
+vanilla,HGBDT_shallow fixed,3_component_isolated_5fold,0.067603,0.5708,0.859,0.067603,0.5708,0.859,7.9067
+vanilla,HGBDT_medium fixed,1_random_row_5fold,0.012916,0.9799,0.9962,0.012916,0.9799,0.9962,12.0934
+vanilla,HGBDT_medium fixed,2_protein_id_legacy_5fold,0.048248,0.77,0.9296,0.048248,0.77,0.9296,10.252
+vanilla,HGBDT_medium fixed,3_component_isolated_5fold,0.059186,0.7028,0.9258,0.059186,0.7028,0.9258,10.2299
+afsample2,"LR(D,Q) fixed C=1.0",1_random_row_5fold,0.082593,0.5611,0.8707,0.082593,0.5611,0.8707,9.9328
+afsample2,"LR(D,Q) fixed C=1.0",2_protein_id_legacy_5fold,0.087602,0.5063,0.8631,0.087602,0.5063,0.8631,9.8131
+afsample2,"LR(D,Q) fixed C=1.0",3_component_isolated_5fold,0.084385,0.5446,0.8629,0.084385,0.5446,0.8629,9.7831
+afsample2,LR(X_pair) fixed C=0.5,1_random_row_5fold,0.057781,0.7527,0.9089,0.057781,0.7527,0.9089,11.1887
+afsample2,LR(X_pair) fixed C=0.5,2_protein_id_legacy_5fold,0.065528,0.7033,0.895,0.065528,0.7033,0.895,10.8446
+afsample2,LR(X_pair) fixed C=0.5,3_component_isolated_5fold,0.061651,0.7198,0.8964,0.061651,0.7198,0.8964,11.0401
+afsample2,LR(X_all5) fixed C=0.5,1_random_row_5fold,0.054541,0.7734,0.9195,0.054541,0.7734,0.9195,11.7159
+afsample2,LR(X_all5) fixed C=0.5,2_protein_id_legacy_5fold,0.06312,0.7167,0.9036,0.06312,0.7167,0.9036,11.242
+afsample2,LR(X_all5) fixed C=0.5,3_component_isolated_5fold,0.059216,0.7323,0.9066,0.059216,0.7323,0.9066,11.4728
+afsample2,HGBDT_shallow fixed,1_random_row_5fold,0.051086,0.8093,0.9255,0.051086,0.8093,0.9255,11.881
+afsample2,HGBDT_shallow fixed,2_protein_id_legacy_5fold,0.061601,0.7298,0.8742,0.061601,0.7298,0.8742,11.2166
+afsample2,HGBDT_shallow fixed,3_component_isolated_5fold,0.060422,0.73,0.855,0.060422,0.73,0.855,11.1908
+afsample2,HGBDT_medium fixed,1_random_row_5fold,0.029421,0.9316,0.9809,0.029421,0.9316,0.9809,13.6435
+afsample2,HGBDT_medium fixed,2_protein_id_legacy_5fold,0.063664,0.7246,0.8979,0.063664,0.7246,0.8979,11.1371
+afsample2,HGBDT_medium fixed,3_component_isolated_5fold,0.057892,0.7478,0.8932,0.057892,0.7478,0.8932,11.3666
+msa_subsampling,"LR(D,Q) fixed C=1.0",1_random_row_5fold,0.07616,0.6181,0.8828,0.07616,0.6181,0.8828,10.2105
+msa_subsampling,"LR(D,Q) fixed C=1.0",2_protein_id_legacy_5fold,0.082163,0.5544,0.8737,0.082163,0.5544,0.8737,10.1175
+msa_subsampling,"LR(D,Q) fixed C=1.0",3_component_isolated_5fold,0.07811,0.6013,0.8771,0.07811,0.6013,0.8771,10.1789
+msa_subsampling,LR(X_pair) fixed C=0.5,1_random_row_5fold,0.057281,0.7575,0.9133,0.057281,0.7575,0.9133,11.4747
+msa_subsampling,LR(X_pair) fixed C=0.5,2_protein_id_legacy_5fold,0.069996,0.672,0.893,0.069996,0.672,0.893,10.6165
+msa_subsampling,LR(X_pair) fixed C=0.5,3_component_isolated_5fold,0.063243,0.7183,0.9015,0.063243,0.7183,0.9015,11.2782
+msa_subsampling,LR(X_all5) fixed C=0.5,1_random_row_5fold,0.054014,0.7743,0.9223,0.054014,0.7743,0.9223,11.8606
+msa_subsampling,LR(X_all5) fixed C=0.5,2_protein_id_legacy_5fold,0.068072,0.6784,0.9026,0.068072,0.6784,0.9026,11.1442
+msa_subsampling,LR(X_all5) fixed C=0.5,3_component_isolated_5fold,0.062188,0.7177,0.9098,0.062188,0.7177,0.9098,11.6296
+msa_subsampling,HGBDT_shallow fixed,1_random_row_5fold,0.048074,0.8364,0.9374,0.048074,0.8364,0.9374,12.0984
+msa_subsampling,HGBDT_shallow fixed,2_protein_id_legacy_5fold,0.064476,0.7355,0.8924,0.064476,0.7355,0.8924,11.3386
+msa_subsampling,HGBDT_shallow fixed,3_component_isolated_5fold,0.058311,0.7581,0.8752,0.058311,0.7581,0.8752,11.2598
+msa_subsampling,HGBDT_medium fixed,1_random_row_5fold,0.02374,0.9534,0.9888,0.02374,0.9534,0.9888,14.0363
+msa_subsampling,HGBDT_medium fixed,2_protein_id_legacy_5fold,0.065158,0.7001,0.9037,0.065158,0.7001,0.9037,11.72
+msa_subsampling,HGBDT_medium fixed,3_component_isolated_5fold,0.05502,0.7624,0.9085,0.05502,0.7624,0.9085,11.9035
+clustering,"LR(D,Q) fixed C=1.0",1_random_row_5fold,0.084918,0.5945,0.8633,0.080651,0.6849,0.8868,10.6356
+clustering,"LR(D,Q) fixed C=1.0",2_protein_id_legacy_5fold,0.089354,0.5387,0.8539,0.086217,0.6226,0.8755,10.2374
+clustering,"LR(D,Q) fixed C=1.0",3_component_isolated_5fold,0.087838,0.5732,0.8548,0.084282,0.6616,0.8786,10.6207
+clustering,LR(X_pair) fixed C=0.5,1_random_row_5fold,0.064172,0.7408,0.8999,0.06334,0.7748,0.916,12.2038
+clustering,LR(X_pair) fixed C=0.5,2_protein_id_legacy_5fold,0.073139,0.6771,0.8842,0.074421,0.6983,0.8976,11.562
+clustering,LR(X_pair) fixed C=0.5,3_component_isolated_5fold,0.073187,0.6826,0.8799,0.073393,0.7191,0.8983,11.6953
+clustering,LR(X_all5) fixed C=0.5,1_random_row_5fold,0.061093,0.7592,0.9049,0.059778,0.7924,0.9196,12.3073
+clustering,LR(X_all5) fixed C=0.5,2_protein_id_legacy_5fold,0.072426,0.6673,0.8786,0.072655,0.6869,0.8907,11.5387
+clustering,LR(X_all5) fixed C=0.5,3_component_isolated_5fold,0.072184,0.6775,0.8739,0.071557,0.7116,0.8894,11.7164
+clustering,HGBDT_shallow fixed,1_random_row_5fold,0.052778,0.8185,0.9354,0.049302,0.8586,0.9553,12.7856
+clustering,HGBDT_shallow fixed,2_protein_id_legacy_5fold,0.075226,0.6792,0.8673,0.082303,0.6925,0.8962,11.5614
+clustering,HGBDT_shallow fixed,3_component_isolated_5fold,0.074722,0.6781,0.8412,0.077568,0.7132,0.8828,11.3266
+clustering,HGBDT_medium fixed,1_random_row_5fold,0.026429,0.9523,0.9875,0.022612,0.9681,0.9913,14.8709
+clustering,HGBDT_medium fixed,2_protein_id_legacy_5fold,0.072005,0.6677,0.8915,0.075342,0.675,0.9149,11.4615
+clustering,HGBDT_medium fixed,3_component_isolated_5fold,0.069747,0.7004,0.891,0.069249,0.7332,0.9151,11.3774

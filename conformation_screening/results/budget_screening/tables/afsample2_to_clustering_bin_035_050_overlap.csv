@@ -1,0 +1,7 @@
+direction,bin_label,model_A,model_B,n_A,n_B,n_intersection,n_union,jaccard_raw,jaccard_weighted
+afsample2->clustering,"[0.35,0.50)",transfer_LR_all5,inmode_ref_LR_all5,1197,930,484,1643,0.2946,0.2756
+afsample2->clustering,"[0.35,0.50)",transfer_LR_all5,transfer_DeepSets_ens3,1197,589,25,1761,0.0142,0.0135
+afsample2->clustering,"[0.35,0.50)",transfer_LR_all5,inmode_ref_DeepSets_ens3,1197,569,63,1703,0.037,0.0331
+afsample2->clustering,"[0.35,0.50)",inmode_ref_LR_all5,transfer_DeepSets_ens3,930,589,16,1503,0.0106,0.0091
+afsample2->clustering,"[0.35,0.50)",inmode_ref_LR_all5,inmode_ref_DeepSets_ens3,930,569,69,1430,0.0483,0.0381
+afsample2->clustering,"[0.35,0.50)",transfer_DeepSets_ens3,inmode_ref_DeepSets_ens3,589,569,45,1113,0.0404,0.0404

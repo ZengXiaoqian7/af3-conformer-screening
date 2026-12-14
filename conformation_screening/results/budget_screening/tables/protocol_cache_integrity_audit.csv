@@ -1,0 +1,5 @@
+mode,n_proteins,n_components,n_groups,n_candidates,n_unique_primary_keys,weight_sum,max_per_protein_weight_err,W_G_d000,W_Y5_d000,W_Yf_d000,Y_gt_G_violations_all_deltas,d_clip_min,d_clip_diag_max,fold_isolation_primary_alt
+vanilla,107,103,21400,107000,21400,107.0,2.22e-16,13.52,11.285,12.155,0,0.0,0.0,PASS
+afsample2,107,103,21400,107000,21400,107.0,2.22e-16,16.37,13.49,14.635,0,0.0,0.0,PASS
+msa_subsampling,107,103,21400,107000,21400,107.0,2.22e-16,16.6,13.71,14.64,0,0.0,0.0,PASS
+clustering,107,103,45370,226850,45370,107.0,4.44e-16,17.7868,15.057571,15.767761,0,0.0,0.0,PASS

@@ -1,0 +1,6 @@
+{
+  "vanilla": "PASS (K=0 exact 0, monotonic K=0..107, fixed-pair full-budget convergence)",
+  "afsample2": "PASS (K=0 exact 0, monotonic K=0..107, fixed-pair full-budget convergence)",
+  "msa_subsampling": "PASS (K=0 exact 0, monotonic K=0..107, fixed-pair full-budget convergence)",
+  "clustering": "PASS (K=0 exact 0, monotonic K=0..107, fixed-pair full-budget convergence)"
+}
