@@ -12,3 +12,8 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .DS_Store
+
+# Superseded local initial 5-figure draft (preserved on disk as rollback archive;
+# finalized manuscript suite lives in scripts/figures_manuscript/ & results/budget_screening/figures_manuscript/)
+conformation_screening/results/budget_screening/figures/
+conformation_screening/scripts/figures/

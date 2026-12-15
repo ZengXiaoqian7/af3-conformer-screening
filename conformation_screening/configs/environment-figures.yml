@@ -1,0 +1,23 @@
+name: af3-figures
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - r-base>=4.4,<4.5
+  - r-ggplot2
+  - r-patchwork
+  - r-ggsci
+  - r-cowplot
+  - r-ggrepel
+  - r-scales
+  - r-viridis
+  - r-rcolorbrewer
+  - r-readr
+  - r-dplyr
+  - r-tidyr
+  - r-jsonlite
+  - r-svglite
+  - r-ragg
+  - r-systemfonts
+  - r-showtext
+  - r-png
