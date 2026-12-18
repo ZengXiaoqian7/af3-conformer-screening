@@ -1,0 +1,13 @@
+mode,metric_a,metric_b,r1_exact_match_all_weighted,r1_exact_match_G1_weighted,r1_same_state_G1_weighted
+vanilla,pLDDT,pTM,0.362897,0.417899,0.787722
+vanilla,pLDDT,neg_PAE,0.60472,0.608358,0.827293
+vanilla,pTM,neg_PAE,0.433131,0.559911,0.918639
+afsample2,pLDDT,pTM,0.381729,0.424863,0.802688
+afsample2,pLDDT,neg_PAE,0.613551,0.623396,0.848809
+afsample2,pTM,neg_PAE,0.434953,0.509163,0.879658
+msa_subsampling,pLDDT,pTM,0.36771,0.395482,0.750301
+msa_subsampling,pLDDT,neg_PAE,0.610701,0.596988,0.809036
+msa_subsampling,pTM,neg_PAE,0.430187,0.501807,0.847289
+clustering,pLDDT,pTM,0.37356,0.410613,0.826175
+clustering,pLDDT,neg_PAE,0.59373,0.584603,0.833724
+clustering,pTM,neg_PAE,0.421004,0.465134,0.865071

@@ -1,0 +1,732 @@
+{
+  "aligner_specification": "Exact Gotoh affine-gap local Smith-Waterman (BLOSUM62, gap_open=11, gap_extend=1; NOT MMseqs2 heuristic) + global Needleman-Wunsch, implemented in src/homology_isolation.py.",
+  "n_uniprot_seqs": 107,
+  "n_rcsb_matched_seqs": 106,
+  "regimes": {
+    "pdb_only": {
+      "description": "Shared experimental PDB references only",
+      "n_components": 103,
+      "n_multi_protein_components": 4,
+      "max_component_size": 2,
+      "n_proteins_in_multi_components": 8,
+      "n_homology_edges": 0,
+      "multi_protein_components": [
+        [
+          "F1NCD6",
+          "Q9DA75"
+        ],
+        [
+          "G2QNH0",
+          "P18238"
+        ],
+        [
+          "P69801",
+          "P69805"
+        ],
+        [
+          "Q9WYC3",
+          "Q9WYC4"
+        ]
+      ],
+      "new_edges_sample": []
+    },
+    "sw30_cov80": {
+      "description": "Exact SW >=30% id & bidir cov >=80% union PDB",
+      "n_components": 98,
+      "n_multi_protein_components": 6,
+      "max_component_size": 5,
+      "n_proteins_in_multi_components": 15,
+      "n_homology_edges": 10,
+      "multi_protein_components": [
+        [
+          "M1VAN7",
+          "P60752",
+          "Q72J05",
+          "Q9WYC3",
+          "Q9WYC4"
+        ],
+        [
+          "F1NCD6",
+          "Q9DA75"
+        ],
+        [
+          "G2QNH0",
+          "P18238"
+        ],
+        [
+          "P00766",
+          "P08709"
+        ],
+        [
+          "P02911",
+          "P0AEQ3"
+        ],
+        [
+          "P69801",
+          "P69805"
+        ]
+      ],
+      "new_edges_sample": [
+        {
+          "source": "uniprot",
+          "uid_a": "F1NCD6",
+          "uid_b": "Q9DA75",
+          "sw_identity": 0.7132,
+          "min_cov": 1.0,
+          "nw_identity": 0.7132
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "G2QNH0",
+          "uid_b": "P18238",
+          "sw_identity": 0.7387,
+          "min_cov": 0.9841,
+          "nw_identity": 0.7264
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "M1VAN7",
+          "uid_b": "P60752",
+          "sw_identity": 0.3192,
+          "min_cov": 0.8434,
+          "nw_identity": 0.2794
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P02911",
+          "uid_b": "P0AEQ3",
+          "sw_identity": 0.3068,
+          "min_cov": 0.9654,
+          "nw_identity": 0.3
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P60752",
+          "uid_b": "Q72J05",
+          "sw_identity": 0.3188,
+          "min_cov": 0.8767,
+          "nw_identity": 0.2962
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P60752",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3472,
+          "min_cov": 0.9515,
+          "nw_identity": 0.3322
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "Q72J05",
+          "uid_b": "Q9WYC3",
+          "sw_identity": 0.3017,
+          "min_cov": 0.9667,
+          "nw_identity": 0.2926
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "Q72J05",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.388,
+          "min_cov": 0.9515,
+          "nw_identity": 0.373
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "Q9WYC3",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3426,
+          "min_cov": 0.9498,
+          "nw_identity": 0.3284
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "F1NCD6",
+          "uid_b": "Q9DA75",
+          "sw_identity": 0.7114,
+          "min_cov": 0.967,
+          "nw_identity": 0.6886
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "G2QNH0",
+          "uid_b": "P18238",
+          "sw_identity": 0.7355,
+          "min_cov": 0.941,
+          "nw_identity": 0.6877
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "M1VAN7",
+          "uid_b": "P60752",
+          "sw_identity": 0.3192,
+          "min_cov": 0.9468,
+          "nw_identity": 0.2962
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "P00766",
+          "uid_b": "P08709",
+          "sw_identity": 0.3539,
+          "min_cov": 0.9265,
+          "nw_identity": 0.315
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "P02911",
+          "uid_b": "P0AEQ3",
+          "sw_identity": 0.3111,
+          "min_cov": 0.9412,
+          "nw_identity": 0.3013
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "P60752",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3454,
+          "min_cov": 0.9499,
+          "nw_identity": 0.3322
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "Q9WYC3",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3408,
+          "min_cov": 0.9583,
+          "nw_identity": 0.3333
+        }
+      ]
+    },
+    "sw30_cov50": {
+      "description": "Shared-domain sensitivity: SW >=30% id & bidir cov >=50% union PDB",
+      "n_components": 97,
+      "n_multi_protein_components": 7,
+      "max_component_size": 5,
+      "n_proteins_in_multi_components": 17,
+      "n_homology_edges": 13,
+      "multi_protein_components": [
+        [
+          "M1VAN7",
+          "P60752",
+          "Q72J05",
+          "Q9WYC3",
+          "Q9WYC4"
+        ],
+        [
+          "F1NCD6",
+          "Q9DA75"
+        ],
+        [
+          "G2QNH0",
+          "P18238"
+        ],
+        [
+          "P00766",
+          "P08709"
+        ],
+        [
+          "P02911",
+          "P0AEQ3"
+        ],
+        [
+          "P0A8V6",
+          "P0A8W0"
+        ],
+        [
+          "P69801",
+          "P69805"
+        ]
+      ],
+      "new_edges_sample": [
+        {
+          "source": "uniprot",
+          "uid_a": "F1NCD6",
+          "uid_b": "Q9DA75",
+          "sw_identity": 0.7132,
+          "min_cov": 1.0,
+          "nw_identity": 0.7132
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "G2QNH0",
+          "uid_b": "P18238",
+          "sw_identity": 0.7387,
+          "min_cov": 0.9841,
+          "nw_identity": 0.7264
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "M1VAN7",
+          "uid_b": "P60752",
+          "sw_identity": 0.3192,
+          "min_cov": 0.8434,
+          "nw_identity": 0.2794
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "M1VAN7",
+          "uid_b": "Q72J05",
+          "sw_identity": 0.3302,
+          "min_cov": 0.7529,
+          "nw_identity": 0.2722
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "M1VAN7",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.318,
+          "min_cov": 0.7069,
+          "nw_identity": 0.257
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P00766",
+          "uid_b": "P08709",
+          "sw_identity": 0.3566,
+          "min_cov": 0.515,
+          "nw_identity": 0.1957
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P02911",
+          "uid_b": "P0AEQ3",
+          "sw_identity": 0.3068,
+          "min_cov": 0.9654,
+          "nw_identity": 0.3
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P0A8V6",
+          "uid_b": "P0A8W0",
+          "sw_identity": 0.3072,
+          "min_cov": 0.5779,
+          "nw_identity": 0.2355
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P60752",
+          "uid_b": "Q72J05",
+          "sw_identity": 0.3188,
+          "min_cov": 0.8767,
+          "nw_identity": 0.2962
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P60752",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3472,
+          "min_cov": 0.9515,
+          "nw_identity": 0.3322
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "Q72J05",
+          "uid_b": "Q9WYC3",
+          "sw_identity": 0.3017,
+          "min_cov": 0.9667,
+          "nw_identity": 0.2926
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "Q72J05",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.388,
+          "min_cov": 0.9515,
+          "nw_identity": 0.373
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "Q9WYC3",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3426,
+          "min_cov": 0.9498,
+          "nw_identity": 0.3284
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "F1NCD6",
+          "uid_b": "Q9DA75",
+          "sw_identity": 0.7114,
+          "min_cov": 0.967,
+          "nw_identity": 0.6886
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "G2QNH0",
+          "uid_b": "P18238",
+          "sw_identity": 0.7355,
+          "min_cov": 0.941,
+          "nw_identity": 0.6877
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "M1VAN7",
+          "uid_b": "P60752",
+          "sw_identity": 0.3192,
+          "min_cov": 0.9468,
+          "nw_identity": 0.2962
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "M1VAN7",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.316,
+          "min_cov": 0.7935,
+          "nw_identity": 0.2676
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "P00766",
+          "uid_b": "P08709",
+          "sw_identity": 0.3539,
+          "min_cov": 0.9265,
+          "nw_identity": 0.315
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "P02911",
+          "uid_b": "P0AEQ3",
+          "sw_identity": 0.3111,
+          "min_cov": 0.9412,
+          "nw_identity": 0.3013
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "P0A8V6",
+          "uid_b": "P0A8W0",
+          "sw_identity": 0.3072,
+          "min_cov": 0.5779,
+          "nw_identity": 0.2355
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "P60752",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3454,
+          "min_cov": 0.9499,
+          "nw_identity": 0.3322
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "Q9WYC3",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3408,
+          "min_cov": 0.9583,
+          "nw_identity": 0.3333
+        }
+      ]
+    },
+    "sw25_cov50": {
+      "description": "Twilight-zone superfamily sensitivity: SW >=25% id & bidir cov >=50% union PDB",
+      "n_components": 86,
+      "n_multi_protein_components": 13,
+      "max_component_size": 6,
+      "n_proteins_in_multi_components": 34,
+      "n_homology_edges": 29,
+      "multi_protein_components": [
+        [
+          "M1VAN7",
+          "O86150",
+          "P60752",
+          "Q72J05",
+          "Q9WYC3",
+          "Q9WYC4"
+        ],
+        [
+          "P02911",
+          "P0AEQ3",
+          "P19491",
+          "P69441",
+          "Q5F9M1"
+        ],
+        [
+          "A0A377JKY9",
+          "P13304",
+          "P21926"
+        ],
+        [
+          "F1NCD6",
+          "Q9DA75"
+        ],
+        [
+          "G2QNH0",
+          "P18238"
+        ],
+        [
+          "O76728",
+          "Q9X6R4"
+        ],
+        [
+          "P00766",
+          "P08709"
+        ],
+        [
+          "P0A8V6",
+          "P0A8W0"
+        ],
+        [
+          "P0AEX9",
+          "Q53W80"
+        ],
+        [
+          "P54708",
+          "P98194"
+        ],
+        [
+          "P61586",
+          "P84080"
+        ],
+        [
+          "P69801",
+          "P69805"
+        ],
+        [
+          "Q02763",
+          "Q16539"
+        ]
+      ],
+      "new_edges_sample": [
+        {
+          "source": "uniprot",
+          "uid_a": "F1NCD6",
+          "uid_b": "Q9DA75",
+          "sw_identity": 0.7132,
+          "min_cov": 1.0,
+          "nw_identity": 0.7132
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "G2QNH0",
+          "uid_b": "P18238",
+          "sw_identity": 0.7387,
+          "min_cov": 0.9841,
+          "nw_identity": 0.7264
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "M1VAN7",
+          "uid_b": "P60752",
+          "sw_identity": 0.3192,
+          "min_cov": 0.8434,
+          "nw_identity": 0.2794
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "M1VAN7",
+          "uid_b": "Q72J05",
+          "sw_identity": 0.3302,
+          "min_cov": 0.7529,
+          "nw_identity": 0.2722
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "M1VAN7",
+          "uid_b": "Q9WYC3",
+          "sw_identity": 0.2983,
+          "min_cov": 0.7399,
+          "nw_identity": 0.2486
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "M1VAN7",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.318,
+          "min_cov": 0.7069,
+          "nw_identity": 0.257
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "O76728",
+          "uid_b": "Q9X6R4",
+          "sw_identity": 0.2665,
+          "min_cov": 0.9469,
+          "nw_identity": 0.2621
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "O86150",
+          "uid_b": "Q72J05",
+          "sw_identity": 0.2516,
+          "min_cov": 0.7733,
+          "nw_identity": 0.2231
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "O86150",
+          "uid_b": "Q9WYC3",
+          "sw_identity": 0.2688,
+          "min_cov": 0.7868,
+          "nw_identity": 0.2361
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "O86150",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.2665,
+          "min_cov": 0.893,
+          "nw_identity": 0.2479
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P00766",
+          "uid_b": "P08709",
+          "sw_identity": 0.3566,
+          "min_cov": 0.515,
+          "nw_identity": 0.1957
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P02911",
+          "uid_b": "P0AEQ3",
+          "sw_identity": 0.3068,
+          "min_cov": 0.9654,
+          "nw_identity": 0.3
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P02911",
+          "uid_b": "Q5F9M1",
+          "sw_identity": 0.2588,
+          "min_cov": 0.7993,
+          "nw_identity": 0.2473
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P0A8V6",
+          "uid_b": "P0A8W0",
+          "sw_identity": 0.3072,
+          "min_cov": 0.5779,
+          "nw_identity": 0.2355
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P0AEQ3",
+          "uid_b": "P69441",
+          "sw_identity": 0.2571,
+          "min_cov": 0.5242,
+          "nw_identity": 0.1972
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P0AEQ3",
+          "uid_b": "Q5F9M1",
+          "sw_identity": 0.2679,
+          "min_cov": 0.8066,
+          "nw_identity": 0.2491
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P0AEX9",
+          "uid_b": "Q53W80",
+          "sw_identity": 0.2552,
+          "min_cov": 0.9571,
+          "nw_identity": 0.2418
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P54708",
+          "uid_b": "P98194",
+          "sw_identity": 0.2771,
+          "min_cov": 0.8774,
+          "nw_identity": 0.2568
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P60752",
+          "uid_b": "Q72J05",
+          "sw_identity": 0.3188,
+          "min_cov": 0.8767,
+          "nw_identity": 0.2962
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P60752",
+          "uid_b": "Q9WYC3",
+          "sw_identity": 0.2677,
+          "min_cov": 0.9656,
+          "nw_identity": 0.261
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P60752",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3472,
+          "min_cov": 0.9515,
+          "nw_identity": 0.3322
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "P61586",
+          "uid_b": "P84080",
+          "sw_identity": 0.2581,
+          "min_cov": 0.6062,
+          "nw_identity": 0.2019
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "Q72J05",
+          "uid_b": "Q9WYC3",
+          "sw_identity": 0.3017,
+          "min_cov": 0.9667,
+          "nw_identity": 0.2926
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "Q72J05",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.388,
+          "min_cov": 0.9515,
+          "nw_identity": 0.373
+        },
+        {
+          "source": "uniprot",
+          "uid_a": "Q9WYC3",
+          "uid_b": "Q9WYC4",
+          "sw_identity": 0.3426,
+          "min_cov": 0.9498,
+          "nw_identity": 0.3284
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "A0A377JKY9",
+          "uid_b": "P13304",
+          "sw_identity": 0.2879,
+          "min_cov": 0.6354,
+          "nw_identity": 0.2376
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "A0A377JKY9",
+          "uid_b": "P21926",
+          "sw_identity": 0.2556,
+          "min_cov": 0.8222,
+          "nw_identity": 0.2264
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "F1NCD6",
+          "uid_b": "Q9DA75",
+          "sw_identity": 0.7114,
+          "min_cov": 0.967,
+          "nw_identity": 0.6886
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "G2QNH0",
+          "uid_b": "P18238",
+          "sw_identity": 0.7355,
+          "min_cov": 0.941,
+          "nw_identity": 0.6877
+        },
+        {
+          "source": "rcsb_chain",
+          "uid_a": "M1VAN7",
+          "uid_b": "P60752",
+          "sw_identity": 0.3192,
+          "min_cov": 0.9468,
+          "nw_identity": 0.2962
+        }
+      ]
+    }
+  }
+}

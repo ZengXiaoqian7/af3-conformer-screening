@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "suite": "refactored_v3",
+  "generated_utc": "2026-12-17T06:02:26Z",
+  "file_counts": {
+    "v3_numerical_tables": 29,
+    "frozen_auxiliary_inputs": 4,
+    "v3_scripts": 15,
+    "v3_manuscript_figures": 21
+  },
+  "groups": {
+    "v3_numerical_tables": {
+      "conformation_screening/results/refactored_v3/tables/v3_01_cumulative_coverage_and_ladder.csv": {
+        "sha256": "e62d439ea62dcadddc23e3d2188b666d24cc7076eadb48170cdbe090b761e932",
+        "bytes": 19429
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_01_exemplar_ensembles.csv": {
+        "sha256": "bb7cf954246c523c47e0a24fc7d97ae12e50aaba1ab54920fe3b7b74c8299ec3",
+        "bytes": 1575
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_01_exemplar_landscapes.csv": {
+        "sha256": "178e46b2997c4140f9f5c701f745b6e393a9680a2a05f64674ec160f3f3a8bfc",
+        "bytes": 166157
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_01_external_afsample3_5cand.csv": {
+        "sha256": "a11de52d0e28fd2376d9087c81975294eafcf89235dbdfccef31e2c073aa82b7",
+        "bytes": 2028
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_01_external_afsample3_fullpool_topk.csv": {
+        "sha256": "c2ff426dd96d635e3f5997cb661a678d57a751ec49216551146a1cd51469df78",
+        "bytes": 6325
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_01_external_confidence_audit.json": {
+        "sha256": "5417cffd2c1813cf01616bfd5849ead1eb0d7e1e8f1c2ec5e41c2bbeef79803e",
+        "bytes": 1872
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_01_failure_decoupling_4way.csv": {
+        "sha256": "994edd8f31c8ba6ed38f4700ec764d28ac5a29984e6d38cc7f7c543c8b2fc0b9",
+        "bytes": 7759
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_01_metric_r1_agreement.csv": {
+        "sha256": "93e32601c452ec62ff4d63ceff2286d104bb872fbe1d9c53336807f1e55d067a",
+        "bytes": 716
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_01_ranking_contrasts_bootstrap.csv": {
+        "sha256": "77e4b2ea8eb33c39cfb34833c51ba5995bc195d68ab09520b08ecf5ae3ff83cf",
+        "bytes": 12595
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_01_top2_collapse_by_metric.csv": {
+        "sha256": "9d42008322d201bfd186aa5975c7f009a0430e9007332d1716ab5a3cd889a1bb",
+        "bytes": 908
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_02_heterogeneity_concentration.csv": {
+        "sha256": "0bd1a3acb040ee88800c02d0270543ad51fcc775fe8ff61e382bd8b2784a6814",
+        "bytes": 1090
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_02_protein_regime_summary.csv": {
+        "sha256": "1e8f55e4e08b098500383ab9790bb8eefcd88ab6d5b54efa994f7535050745c0",
+        "bytes": 4298
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_02_protein_state_confidence_bias.csv": {
+        "sha256": "6a384d0cb3d32f48ab729b57b4780c6f0c88d43c98ab4804a70ad87c6cc86256",
+        "bytes": 135085
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_02_rank_profile_r1_to_r5.csv": {
+        "sha256": "3d4379254871937c9ee3d950314187e317689dd64484b9fe60e2f5e8a127bb6f",
+        "bytes": 13673
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_02_state_bias_correlations.csv": {
+        "sha256": "82a78a71c94ad5b702e9087e440f71164b077b4022c6dd58e40dbe8573a6f447",
+        "bytes": 37954
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_02_stratified_tau_and_deposition.csv": {
+        "sha256": "162d6922baba06ac9780f1eedbac72f154322eb2e8177d8972c11163d30e269c",
+        "bytes": 7749
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_03_diversity_tail_and_continuous_quality.csv": {
+        "sha256": "5cbe2afdc325ad840519ded07281b741da37d22fc5616da16f2b09507d507172",
+        "bytes": 3618
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_03_far_vs_r5_gating_sensitivity.csv": {
+        "sha256": "dd9846e21fe5ac8196598ea3a67defacb4ffaa123f0e9dcc53645b88c3457bb2",
+        "bytes": 5302
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_03_gating_contrasts_bootstrap.csv": {
+        "sha256": "62aab9927e0acb51fafa34f5058f4ed0cefd2f98fff33945a8d26300eaf0c8f0",
+        "bytes": 20844
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_03_gating_family_summary.csv": {
+        "sha256": "c74bb0fe32127347a054fbeac0a7a487d6dd399ab63e450492686cd82b233543",
+        "bytes": 51463
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_03_zero_trap_diagnosis.csv": {
+        "sha256": "a649459f7a215ae0b9342beb71efc852b119ebf41d16804ec67684eb23c35f28",
+        "bytes": 993
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_04_ability_AB_permutation.csv": {
+        "sha256": "db5dbeeb2044e489fc4750c5221a86f73e39ddb9719d74c9f861d7f0131c747c",
+        "bytes": 6818
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_04_bootstrap_fix_audit.csv": {
+        "sha256": "95ec87d46cf93e4a612a3fd3fe8272f65ec55ae64b4dec292c6a0588687ebfa5",
+        "bytes": 1281
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_04_delta_threshold_sensitivity.csv": {
+        "sha256": "73a5cb9e16ffb55f1f090dc1a10426b7ad427f3def77a410b68fa6773ff7a403",
+        "bytes": 1407
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_04_homology_clusters_audit.json": {
+        "sha256": "03aaae58adcbd42db8437554766527fec5306f92a32788ad435e128fcdfb9e69",
+        "bytes": 17690
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_04_homology_sensitivity_sw.csv": {
+        "sha256": "957a32972101bf706468cb4ebe819f2e11209ea6ef08e36c64d34502296aa3d9",
+        "bytes": 3110
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_04_ml_boundary_consolidated.csv": {
+        "sha256": "8eb56aacc128d081cf62bbf416cd07e766dad5f77f48fd38d90e87ec8acda3f4",
+        "bytes": 1119
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_04_multiseed_retrain_variance.csv": {
+        "sha256": "f7786e178114ae7785b69f14c9d480f687cb47d8ae906e8ce2850d007f4ff427",
+        "bytes": 1181
+      },
+      "conformation_screening/results/refactored_v3/tables/v3_04_within_protein_auroc.csv": {
+        "sha256": "102d74938b4801345b02c57306988e4f6677a22eb398955b7ba43249e2afcb7d",
+        "bytes": 7298
+      }
+    },
+    "frozen_auxiliary_inputs": {
+      "conformation_screening/results/tables/14_p71447_exp_vs_pred_comparison.csv": {
+        "sha256": "44dc4e0d974fb087ef10d94cca17fb39251ebd051fc6fbc33ff5a2c72b69cf13",
+        "bytes": 2317
+      },
+      "conformation_screening/results/tables/14_extra_states_group_H_and_pairs.csv": {
+        "sha256": "8d351490511b94db0474a2a8fa406d276271528dbc71d5692d89398e6a7dbb8d",
+        "bytes": 1905
+      },
+      "conformation_screening/results/budget_screening/tables/structural_case_and_zip_audit.json": {
+        "sha256": "c636144d92c5e00cd176b3bff561953a906c6426dd3ae44072bc11e0a0b57e6a",
+        "bytes": 10753
+      },
+      "conformation_screening/results/budget_screening/tables/nested_geometry_lr_summary.csv": {
+        "sha256": "3607b1f4998aa3abccb3270a9f68dea8ad2bbfbf843cf812245ad997587b464e",
+        "bytes": 7427
+      }
+    },
+    "v3_scripts": {
+      "conformation_screening/scripts_v3/figures_manuscript/_theme_and_palette_v3.R": {
+        "sha256": "26ab7659f1b5986879a36c9620138090e2cb0af15ff8f8060bfdc7fb0fcb880c",
+        "bytes": 7533
+      },
+      "conformation_screening/scripts_v3/figures_manuscript/fig01_motivation_and_cases.R": {
+        "sha256": "cfd3434a9a6ccc29769b95dcc58a491aa691825f1fc839bae015f87028d9c3c3",
+        "bytes": 9844
+      },
+      "conformation_screening/scripts_v3/figures_manuscript/fig02_sampling_vs_ranking_decoupling.R": {
+        "sha256": "58221b2621c066209a2a7c158b5d9642b57ef1d23147d23fb3e2a819e39c235b",
+        "bytes": 9770
+      },
+      "conformation_screening/scripts_v3/figures_manuscript/fig03_divergence_mechanisms_and_heterogeneity.R": {
+        "sha256": "78b669f395972cba0523c7dbdabca923e62d7adb09b0de7af100f9008382efdf",
+        "bytes": 10683
+      },
+      "conformation_screening/scripts_v3/figures_manuscript/fig04_diversity_traps_and_nonlinear_gating.R": {
+        "sha256": "bca683cadf1a96b435654b96b9f04c6eb181035040376f76a01f00b6d36c811d",
+        "bytes": 10454
+      },
+      "conformation_screening/scripts_v3/figures_manuscript/fig05_ml_boundary_diagnostics.R": {
+        "sha256": "ae9f79f50e1257980e37cf29bb2aa017e9abc387e18ab7e7b331b109ce47a076",
+        "bytes": 9366
+      },
+      "conformation_screening/scripts_v3/figures_manuscript/fig06_robustness_and_evaluation_boundaries.R": {
+        "sha256": "4a72536341e17cda4744257526c01512b5cf353b716b2e22c908c287ee37a270",
+        "bytes": 8634
+      },
+      "conformation_screening/scripts_v3/figures_manuscript/generate_manifest_sha256_v3.py": {
+        "sha256": "dfef35e2bc56ae3e07931a79ad384832f233423803bb1f3c3257f86b55b467b2",
+        "bytes": 4854
+      },
+      "conformation_screening/scripts_v3/figures_manuscript/run_figures_v3.sh": {
+        "sha256": "f00a0625077b2f5aadcada4b70247a54383b716cfd75d70a4ab91df157ddd5de",
+        "bytes": 2811
+      },
+      "conformation_screening/scripts_v3/run_v3_01_sampling_ranking_external.py": {
+        "sha256": "0d1da762c762a882c617b576fa14b35ead856e0baf003d75a75910a6b5d4f7b8",
+        "bytes": 38146
+      },
+      "conformation_screening/scripts_v3/run_v3_02_mechanisms_and_heterogeneity.py": {
+        "sha256": "07294108b66803a5ac1812fc5d99d0e805dca68b0d9b1931d47ed3810ccced90",
+        "bytes": 29439
+      },
+      "conformation_screening/scripts_v3/run_v3_03_diversity_traps_and_gating.py": {
+        "sha256": "980e9042bcb6bc5a0a2f68f77e49e586a92f9b9b0cc60def7602ee621371c792",
+        "bytes": 22702
+      },
+      "conformation_screening/scripts_v3/run_v3_04_ml_boundaries_and_robustness.py": {
+        "sha256": "b261622a28265f3d9213af78dcd7205f92bdb4369d0187625f04b9445ca281a7",
+        "bytes": 39906
+      },
+      "conformation_screening/scripts_v3/test_v3_pipeline.py": {
+        "sha256": "0c8be87e485981b730ebd3f4121c1a012b81d2a41b2b384a72fc6d510f031736",
+        "bytes": 8403
+      },
+      "conformation_screening/scripts_v3/v3_stats.py": {
+        "sha256": "83aa06ad6345bf31abe395e65089d68b2c4c13bf55ad4fd347f54aaeb07f6db5",
+        "bytes": 24991
+      }
+    },
+    "v3_manuscript_figures": {
+      "conformation_screening/results/refactored_v3/figures_manuscript/assets/p71447_af3_overlay.png": {
+        "sha256": "b86edfd4460c4d62d1e2e6df8a4c911c0648b4d3837b6ae32e02d50ad942736b",
+        "bytes": 418302
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/assets/p71447_crystal_overlay.png": {
+        "sha256": "61a6a06c24b843795a23fdb4559b98eb30be180747ee940e6fad0cb5e849bcef",
+        "bytes": 468865
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/captions_v3.md": {
+        "sha256": "5fe139a4881b6ff1c2cfcea961322bf3155b872bdef43e8f67e7e6f5d4bf7566",
+        "bytes": 11210
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig01_motivation_and_cases.pdf": {
+        "sha256": "1116d0efa61d3de80aee31306878967fc06a0bb7c11ceb0cee20c26c3bd9516c",
+        "bytes": 1044111
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig01_motivation_and_cases.png": {
+        "sha256": "9cde50b296696957a04dff3f7e1d2cab30f357a26cf9f9ed732928afd679c8fc",
+        "bytes": 746830
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig01_motivation_and_cases.svg": {
+        "sha256": "9bee9fc8c7dcd03b34dd094c9eb6b2b75560531f1f5eeec79f3ab2351722630e",
+        "bytes": 1460680
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig02_sampling_vs_ranking_decoupling.pdf": {
+        "sha256": "b3d9bd5e3aa9f4dde27986665af86e148d7daa48b6eb0dfd9bbbf86a4971ea1d",
+        "bytes": 69772
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig02_sampling_vs_ranking_decoupling.png": {
+        "sha256": "4c976dbe4867f6b82d281c25af9edc531784a04383712ccce072329be9c459e9",
+        "bytes": 452637
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig02_sampling_vs_ranking_decoupling.svg": {
+        "sha256": "0f5a236f211f02e2b9933bc8eb06e17e6279d2afea025136b462f9952a4426ab",
+        "bytes": 63548
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig03_divergence_mechanisms_and_heterogeneity.pdf": {
+        "sha256": "b8d39702f660b719b63b9db075d596e5c1b34ce98e7d165140f325ec2265e531",
+        "bytes": 120009
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig03_divergence_mechanisms_and_heterogeneity.png": {
+        "sha256": "ea4bbde7c72745ba3df67eb77d28c10c0b195a2b853f9d9e69f6bf4e24908d1d",
+        "bytes": 619278
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig03_divergence_mechanisms_and_heterogeneity.svg": {
+        "sha256": "9536f047593c4503fd2431e7bb4eb45742ea582898411121b11a27ff42a08bab",
+        "bytes": 116294
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig04_diversity_traps_and_nonlinear_gating.pdf": {
+        "sha256": "4a570d1c92eb7e843a78d3fdad37e14661d208253a0a011d050a8dcdacc433a4",
+        "bytes": 121369
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig04_diversity_traps_and_nonlinear_gating.png": {
+        "sha256": "df3d26a1cae3b94ae7c6971343610b946dba6bd625bc246c276d2c3bd0c975a4",
+        "bytes": 486360
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig04_diversity_traps_and_nonlinear_gating.svg": {
+        "sha256": "3914839ec5dace2104aba5b16dc65fba5bdc1334c08b52b198841a76612196a2",
+        "bytes": 67149
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig05_ml_boundary_diagnostics.pdf": {
+        "sha256": "e9f6ca7feedea364a48c89b92e5772ff237ef4b269f627b79566f73f74946730",
+        "bytes": 78682
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig05_ml_boundary_diagnostics.png": {
+        "sha256": "f9a0978225c78236d4493c4c156aca7eca5c5bf2cc3b3c4d8691d2675abb8c59",
+        "bytes": 369387
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig05_ml_boundary_diagnostics.svg": {
+        "sha256": "dbe33e3204e5f293de29732ef265bd01cc45cda4612b51987cfdad217f9c945b",
+        "bytes": 49954
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig06_robustness_and_evaluation_boundaries.pdf": {
+        "sha256": "64de59f897cc6898690d376f8bcdaed88b67912ebae30d7f725792a64fca4589",
+        "bytes": 93987
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig06_robustness_and_evaluation_boundaries.png": {
+        "sha256": "bc09c755745b09c3882f3bceb6c02c8d13b8c2ec500ac15c777984dc68015036",
+        "bytes": 489135
+      },
+      "conformation_screening/results/refactored_v3/figures_manuscript/fig06_robustness_and_evaluation_boundaries.svg": {
+        "sha256": "500048847f4f380daa0eee331df0aea4df57cf5221cfacb76b4f93d23a68508c",
+        "bytes": 67856
+      }
+    }
+  }
+}

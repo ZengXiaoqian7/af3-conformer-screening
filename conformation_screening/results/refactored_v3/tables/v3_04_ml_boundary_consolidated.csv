@@ -1,0 +1,5 @@
+mode,DeepSets_mean_best_epoch_3seeds,DeepSets_min_best_epoch,DeepSets_epochs_by_seed,leak_LR_comp_iso_AP,leak_LR_random_row_AP,leak_LR_AP_inflation,leak_LR_comp_iso_k21,leak_LR_random_row_k21,leak_HGBDTmed_comp_iso_AP,leak_HGBDTmed_random_row_AP,leak_HGBDTmed_AP_inflation,leak_HGBDTmed_comp_iso_k21,leak_HGBDTmed_random_row_k21,nested_Yf_L0_0dist_wf_k20,nested_Yf_L1_1dist_D5_wf_k20,nested_Yf_L2_4dist_anchor_wf_k20,nested_Yf_L3_10dist_all_wf_k20,nested_Yf_delta_L1_minus_L0_wf_k20,nested_Yf_delta_L3_minus_L1_wf_k20
+vanilla,3.87,2.8,5.2/2.8/3.6,0.7122,0.8505,0.1383,9.6673,10.7804,0.7028,0.9799,0.2771,10.2299,12.0934,7.9042,8.332,8.2912,8.0903,0.4278,-0.2417
+afsample2,3.93,3.4,3.4/4.0/4.4,0.7323,0.7734,0.0411,11.4728,11.7159,0.7478,0.9316,0.1838,11.3666,13.6435,8.9377,9.9001,9.8896,9.902,0.9624,0.0019
+msa_subsampling,4.13,3.6,3.6/4.0/4.8,0.7177,0.7743,0.0566,11.6296,11.8606,0.7624,0.9534,0.191,11.9035,14.0363,8.8194,10.2045,10.246,10.2742,1.3851,0.0697
+clustering,1.73,1.2,2.8/1.2/1.2,0.6775,0.7592,0.0817,11.7164,12.3073,0.7004,0.9523,0.2519,11.3774,14.8709,8.6594,10.2226,10.2538,10.2073,1.5632,-0.0153

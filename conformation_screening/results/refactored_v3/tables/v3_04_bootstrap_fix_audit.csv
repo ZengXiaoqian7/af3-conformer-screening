@@ -1,0 +1,9 @@
+mode,homology_regime,contrast,old_frozen_proteins,new_frozen_proteins,old_wf_point,old_wf_boot_mean,old_shrinkage_bias,old_boot_sd,old_ci95_lo,old_ci95_hi,new_global_point,new_constfrac_boot_mean,new_shrinkage_bias,new_boot_sd,new_ci95_lo,new_ci95_hi
+vanilla,pdb_only,DQ_p4_minus_DQ_p1,8,0,2.1938,1.7824,-0.4114,0.882,0.2569,3.6951,1.8996,1.9167,0.0171,1.0218,0.281,4.1624
+vanilla,pdb_only,LR_all5_minus_DQ_p4,8,0,-0.5325,-0.4325,0.1,0.5283,-1.6571,0.398,-1.0682,-0.9146,0.1536,0.7179,-2.5032,0.16
+vanilla,sw30_cov80,DQ_p4_minus_DQ_p1,11,0,1.6523,1.4214,-0.2309,0.9205,-0.238,3.3523,1.8996,1.9019,0.0023,1.0426,0.2787,4.2882
+vanilla,sw30_cov80,LR_all5_minus_DQ_p4,11,0,0.1256,0.2062,0.0806,0.4789,-0.4681,1.386,-0.1241,-0.0748,0.0493,0.3156,-0.6884,0.554
+afsample2,pdb_only,DQ_p4_minus_DQ_p1,8,0,3.3721,2.9267,-0.4454,0.9031,1.2667,4.7324,3.7631,3.619,-0.1441,1.1959,1.4259,6.0971
+afsample2,pdb_only,LR_all5_minus_DQ_p4,8,0,0.0263,0.0454,0.0191,0.3339,-0.599,0.7021,-0.0669,-0.0581,0.0088,0.3468,-0.732,0.6138
+afsample2,sw30_cov80,DQ_p4_minus_DQ_p1,11,0,3.5096,2.9768,-0.5328,0.979,1.204,4.9101,3.7631,3.5955,-0.1676,1.201,1.5086,6.2541
+afsample2,sw30_cov80,LR_all5_minus_DQ_p4,11,0,-0.1813,-0.1587,0.0226,0.2709,-0.6811,0.3651,-0.0931,-0.0869,0.0062,0.3605,-0.749,0.6651

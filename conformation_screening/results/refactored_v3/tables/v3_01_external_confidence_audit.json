@@ -1,0 +1,66 @@
+{
+  "readme_confidence_excerpts": [
+    "confidence  Mean pLDDT of the ensemble. Empty for BioEmu, which does not",
+    "produce a comparable confidence measure.",
+    "RMSD_s0, RMSD_s1, confidence. Additionally:",
+    "- BioEmu is not an AlphaFold-based method. It has no pLDDT-equivalent, so",
+    "`confidence` is empty for all 237 BioEmu rows, and `rand` is not meaningful."
+  ],
+  "documented_definition": "Per-model mean pLDDT (0-100 scale); AF3 official ranking_score is not included in Zenodo 22669617.",
+  "cells": {
+    "cfold/AF3vanilla": {
+      "n_models_kept": 226000,
+      "min": 46.6573,
+      "q05": 78.7576,
+      "median": 88.0301,
+      "q95": 94.5161,
+      "max": 96.7581,
+      "frac_gt_1_confirming_0_100_scale": 1.0
+    },
+    "cfold/AFsample3": {
+      "n_models_kept": 226000,
+      "min": 37.7385,
+      "q05": 73.3943,
+      "median": 85.8681,
+      "q95": 92.4989,
+      "max": 95.9093,
+      "frac_gt_1_confirming_0_100_scale": 1.0
+    },
+    "fold-switches/AF3vanilla": {
+      "n_models_kept": 92000,
+      "min": 40.1815,
+      "q05": 70.5682,
+      "median": 85.45,
+      "q95": 94.2332,
+      "max": 96.6331,
+      "frac_gt_1_confirming_0_100_scale": 1.0
+    },
+    "fold-switches/AFsample3": {
+      "n_models_kept": 92000,
+      "min": 40.7322,
+      "q05": 63.346,
+      "median": 82.1656,
+      "q95": 92.0813,
+      "max": 95.5357,
+      "frac_gt_1_confirming_0_100_scale": 1.0
+    },
+    "tp16/AF3vanilla": {
+      "n_models_kept": 16000,
+      "min": 64.9924,
+      "q05": 72.7592,
+      "median": 77.9076,
+      "q95": 85.2025,
+      "max": 86.5608,
+      "frac_gt_1_confirming_0_100_scale": 1.0
+    },
+    "tp16/AFsample3": {
+      "n_models_kept": 16000,
+      "min": 41.4332,
+      "q05": 71.7785,
+      "median": 79.3488,
+      "q95": 86.0733,
+      "max": 87.8242,
+      "frac_gt_1_confirming_0_100_scale": 1.0
+    }
+  }
+}

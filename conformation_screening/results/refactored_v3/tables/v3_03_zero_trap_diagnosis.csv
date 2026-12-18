@@ -1,0 +1,5 @@
+mode,frac_groups_D_eq_0_weighted,frac_groups_D0_and_Q_ge_070_weighted,frac_groups_Dgt0_G0_low_pTM05_weighted,K50_risk_DQ_p4,K50_risk_FloorPower_p4_eps0.01,K50_risk_TierGate_q0.70,K50_risk_LR_all5,K50_risk_DeepSets_ens3,K80_risk_DQ_p4,K80_risk_FloorPower_p4_eps0.01,K80_risk_TierGate_q0.70,K80_risk_LR_all5,K80_risk_DeepSets_ens3,K80_hits_DQ_p4,K80_hits_FloorPower_p4_eps0.01,K80_hits_TierGate_q0.70,K80_hits_LR_all5,K80_hits_DeepSets_ens3
+vanilla,0.15014,0.15014,0.04173,2.4445,1.5475,0.0,0.7093,1.1622,4.273,2.771,0.0,1.1299,2.9648,11.6907,11.9149,8.5871,12.0694,11.8215
+afsample2,0.10238,0.10234,0.09136,3.9519,2.2709,0.0,1.8398,1.8687,8.4668,5.5248,0.0,2.9719,7.6089,14.239,14.5032,12.0507,14.3046,13.9476
+msa_subsampling,0.11944,0.11944,0.06776,3.2203,1.9352,0.0,1.0179,0.7074,6.3229,4.0877,0.0,1.8917,2.9058,14.1042,14.4521,11.6726,14.3944,13.7425
+clustering,0.11753,0.1175,0.07634,3.0645,1.9072,0.0,1.3739,3.4403,7.1114,4.458,0.0,2.4274,6.371,15.536,15.6774,12.7697,15.1124,14.8326
